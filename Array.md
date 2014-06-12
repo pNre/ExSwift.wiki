@@ -61,7 +61,7 @@ array.last()
 > If `n` is negative, returns the `abs(n)-th` element counting from the end where `-1` is the last element.
 
 ##### If `r` is `Range<Int>`
-> Returns a subarray of `self` with the elements in the range `r`.
+> Returns a subarray of `self` containing the elements in the range `r`.
 
 #### Signatures
 * `get (n: Int) -> Element?`
