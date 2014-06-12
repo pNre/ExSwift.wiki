@@ -1,11 +1,11 @@
 ## Contents
-* [Instance methods](instance-methods)
-
+* Instance
+  - [Methods](methods)
+  - [Mutating methods](mutating-methods)
 
 ***
 
-
-## Instance methods
+## Methods
 ### `first`
 
 * `first () -> Element?`
@@ -173,21 +173,6 @@ array.contains("Z")
 
 ***
 
-### `remove`
-
-* `remove <U: Equatable> (element: U)`
-
-> If `self` contains `item`, removes it.
-
-#### Example
-```
-let array = ["A", "B", "C", "D"]
-array.remove("B")
-array
-// → ["A", "C", "D"]
-```
-***
-
 ### `difference`
 
 * `difference <T: Equatable> (values: Array<T>...) -> Array<T>`
@@ -301,4 +286,93 @@ array.indexOf(10)
 ```
 [1, 2].zip(["A", "B"])
 // → [[1, "A"], [2, "B"]]
+```
+
+***
+
+### `shuffled`
+
+* `shuffled () -> Array`
+
+> Returns a shuffled copy of `self` using the Fisher-Yates shuffle. 
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+array.shuffled()
+// → ["D", "A", "B", "C"]
+```
+***
+
+### `sample`
+
+* `sample (size n: Int = 1) -> Array<T>`
+
+> Returns an array of `n` random `self` elements. 
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+array.sample(2)
+// → ["D", "A"]
+```
+***
+
+### `max`
+
+* `max <T: Comparable> () -> T`
+
+> If `self`'s elements implement `Comparable`, returns the biggest one. 
+
+#### Example
+```
+let array = [5, 1, 0, 10, 3]
+array.max() as Int
+// → 10
+```
+***
+
+### `min`
+
+* `min <T: Comparable> () -> T`
+
+> If `self`'s elements implement `Comparable`, returns the smallest one. 
+
+#### Example
+```
+let array = [5, 1, 0, 10, 3]
+array.min() as Int
+// → 0
+```
+
+## Mutating Methods
+
+### `remove`
+
+* `remove <U: Equatable> (element: U)`
+
+> If `self` contains `item`, removes it.
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+array.remove("B")
+array
+// → ["A", "C", "D"]
+```
+
+***
+
+### `shuffle`
+
+* `shuffle ()`
+
+> Shuffles the items in `self` using the Fisher-Yates shuffle. 
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+array.shuffle()
+array
+// → ["D", "A", "B", "C"]
 ```
