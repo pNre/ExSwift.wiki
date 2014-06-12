@@ -1,7 +1,7 @@
 ## Contents
 * Instance
-  - [Methods](methods)
-  - [Mutating methods](mutating-methods)
+  - [Methods](#methods)
+  - [Mutating methods](#mutating-methods)
 
 ***
 
