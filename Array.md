@@ -60,6 +60,6 @@ array.last()
 > If `n` is negative, returns the `abs(n)-th` element counting from the end where `-1` is the last element.
 
 #### Examples
-##### `n > 0`
-##### `n > count > 0`
-##### `n < 0`
+##### n > 0
+##### n > count > 0
+##### n < 0
