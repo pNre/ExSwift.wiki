@@ -1,6 +1,10 @@
 ## Contents
 * [Instance methods](instance-methods)
 
+
+***
+
+
 ## Instance methods
 ### `first`
 > If `self` contains at least one element (`count > 0`), returns its first element (`self[0]`).
@@ -22,6 +26,10 @@ let array: Int[] = []
 array.first()
 // → nil
 ```
+
+
+***
+
 
 ### `last`
 > If `self` contains at least one element (`count > 0`), returns its last element (`self[count - 1]`).
