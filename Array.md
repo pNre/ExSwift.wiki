@@ -9,7 +9,6 @@
 ### `first ()`
 > If `self` contains at least one element (`count > 0`), returns its first element (`self[0]`).
 
-#### Signatures
 * `first () -> Element?`
 
 #### Example
@@ -34,7 +33,6 @@ array.first()
 ### `last ()`
 > If `self` contains at least one element (`count > 0`), returns its last element (`self[count - 1]`).
 
-#### Signatures
 * `last () -> Element?`
 
 #### Examples
@@ -60,11 +58,11 @@ array.last()
 > If `n` is positive and `self` contains `n > count > 0` elements, returns the `n % count` element.<br>
 > If `n` is negative, returns the `abs(n)-th` element counting from the end where `-1` is the last element.
 
+* `get (n: Int) -> Element?`
+
 ##### If `r` is `Range<Int>`
 > Returns a subarray of `self` containing the elements in the range `r`.
 
-#### Signatures
-* `get (n: Int) -> Element?`
 * `get (r: Range<Int>) -> Array`
 
 #### Examples
@@ -99,7 +97,6 @@ array.get(0..2)!
 ### `at (indexes...)`
 > Maps each index in `indexes` to its value in `self`.
 
-#### Signature
 * `at (indexes: Int...) -> Array`
 
 #### Example
@@ -114,7 +111,6 @@ array.at(0, 2)
 ### `take (n)`
 > Returns the first `n` elements of `self`.
 
-#### Signature
 * `take (n: Int) -> Array`
 
 #### Example
@@ -129,7 +125,6 @@ array.take(2)
 ### `tail (n)`
 > Returns the last `n` elements of `self`.
 
-#### Signature
 * `tail (n: Int) -> Array`
 
 #### Example
@@ -144,7 +139,6 @@ array.tail(2)
 ### `skip (n)`
 > Returns the subsequence `n..(count - n)` of `self`.
 
-#### Signature
 * `skip (n: Int) -> Array`
 
 #### Example
@@ -159,7 +153,6 @@ array.skip(1)
 ### `contains (items...)`
 > Returns `true` if `self` contains `items`, `false` otherwise.
 
-#### Signature
 * `contains <T: Equatable> (item: T...) -> Bool`
 
 #### Example
@@ -177,7 +170,6 @@ array.contains("Z")
 ### `remove (item)`
 > If `self` contains `item`, removes it.
 
-#### Signature
 * `remove <U: Equatable> (element: U)`
 
 #### Example
