@@ -93,3 +93,18 @@ array.get(-1)!
 array.get(0..2)!
 // → [1, 2]
 ```
+
+***
+
+### `at (indexes...)`
+> Maps each index in `indexes` to its value in `self`.
+
+#### Signature
+* `at (indexes: Int...) -> Array`
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+array.at(0, 2)
+// → ["A", "C"]
+```
