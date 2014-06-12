@@ -250,3 +250,18 @@ array_1.union(array_2, array_3)
 array_1 | array_2 | array_3
 // → [1, 2, 3, 4, 5]
 ```
+
+***
+
+### `unique`
+
+* `unique <T: Equatable> () -> Array<T>`
+
+> Returns a new copy of `self` without duplicate values.
+
+#### Example
+```
+let array = [1, 2, 2, 5, 4, 3, 4]
+array.unique()
+// → [1, 2, 3, 4, 5]
+```
