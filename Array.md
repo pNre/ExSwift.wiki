@@ -55,11 +55,41 @@ array.last()
 ***
 
 ### `get (n)`
+##### If `n` is `Int`
 > If `n` is positive and `self` contains at least `n` elements, returns the `n-th` element.<br>
 > If `n` is positive and `self` contains `n > count > 0` elements, returns the `n % count` element.<br>
 > If `n` is negative, returns the `abs(n)-th` element counting from the end where `-1` is the last element.
 
+##### If `r` is `Range<Int>`
+> Returns a subarray of `self` with the elements in the range `r`.
+
+#### Signatures
+* `get (n: Int) -> Element?`
+* `get (r: Range<Int>) -> Array`
+
 #### Examples
-##### n > 0
-##### n > count > 0
-##### n < 0
+Considering `let array = [1, 2, 3, 4]`
+
+##### `n: Int`, `n > 0`
+```
+array.get(2)!
+// → 3
+```
+
+##### `n: Int`, `n > count > 0`
+```
+array.get(4)!
+// → 1
+```
+
+##### `n: Int`, `n < 0`
+```
+array.get(-1)!
+// → 4
+```
+
+##### `r: Range<Int>`
+```
+array.get(0..2)!
+// → [1, 2]
+```
