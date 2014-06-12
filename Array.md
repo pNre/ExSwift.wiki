@@ -108,3 +108,82 @@ let array = ["A", "B", "C", "D"]
 array.at(0, 2)
 // → ["A", "C"]
 ```
+
+***
+
+### `take (n)`
+> Returns the first `n` elements of `self`.
+
+#### Signature
+* `take (n: Int) -> Array`
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+array.take(2)
+// → ["A", "B"]
+```
+
+***
+
+### `tail (n)`
+> Returns the last `n` elements of `self`.
+
+#### Signature
+* `tail (n: Int) -> Array`
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+array.tail(2)
+// → ["C", "D"]
+```
+
+***
+
+### `skip (n)`
+> Returns the subsequence `n..(count - n)` of `self`.
+
+#### Signature
+* `skip (n: Int) -> Array`
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+array.skip(1)
+// → ["B", "C", "D"]
+```
+
+***
+
+### `contains (items...)`
+> Returns `true` if `self` contains `items`, `false` otherwise.
+
+#### Signature
+* `contains <T: Equatable> (item: T...) -> Bool`
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+array.contains("A", "C")
+// → true
+
+array.contains("Z")
+// → false
+```
+
+***
+
+### `remove (item)`
+> If `self` contains `item`, removes it.
+
+#### Signature
+* `remove <U: Equatable> (element: U)`
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+array.remove("B")
+array
+// → ["A", "C", "D"]
+```
