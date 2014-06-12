@@ -1,5 +1,5 @@
-# Array
 ## Contents
+* [Instance methods](instance-methods)
 
 ## Instance methods
 ### `first`
