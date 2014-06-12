@@ -265,3 +265,40 @@ let array = [1, 2, 2, 5, 4, 3, 4]
 array.unique()
 // → [1, 2, 3, 4, 5]
 ```
+
+***
+
+### `indexOf`
+
+* `indexOf <T: Equatable> (item: T) -> Int`
+
+> If `self` contains any `item`, returns the index of the first one, `-1` if `item` is not in `self`.
+
+#### Example
+
+```
+let array = [5, 6, 7]
+
+/* array contains 7 */
+array.indexOf(7)
+// → 2
+
+/* array does not contain 10 */
+array.indexOf(10)
+// → -1
+```
+
+***
+
+### `zip`
+
+* `zip (arrays: Array<Any>...) -> Array<Array<Any?>>`
+
+> Creates an array of arrays. The first one, contains the first elements of `self` and the given `arrays`. The second one, contains the second elements of `self` and the given `arrays`, ...
+
+#### Example
+
+```
+[1, 2].zip(["A", "B"])
+// → [[1, "A"], [2, "B"]]
+```
