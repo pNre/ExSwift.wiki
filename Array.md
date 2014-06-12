@@ -6,10 +6,11 @@
 
 
 ## Instance methods
-### `first ()`
-> If `self` contains at least one element (`count > 0`), returns its first element (`self[0]`).
+### `first`
 
 * `first () -> Element?`
+
+> If `self` contains at least one element (`count > 0`), returns its first element (`self[0]`).
 
 #### Example
 ##### Non empty array
@@ -30,10 +31,11 @@ array.first()
 ***
 
 
-### `last ()`
-> If `self` contains at least one element (`count > 0`), returns its last element (`self[count - 1]`).
+### `last`
 
 * `last () -> Element?`
+
+> If `self` contains at least one element (`count > 0`), returns its last element (`self[count - 1]`).
 
 #### Examples
 ##### Non empty array
@@ -52,18 +54,20 @@ array.last()
 
 ***
 
-### `get (n)`
+### `get`
 ##### If `n` is `Int`
+
+* `get (n: Int) -> Element?`
+
 > If `n` is positive and `self` contains at least `n` elements, returns the `n-th` element.<br>
 > If `n` is positive and `self` contains `n > count > 0` elements, returns the `n % count` element.<br>
 > If `n` is negative, returns the `abs(n)-th` element counting from the end where `-1` is the last element.
 
-* `get (n: Int) -> Element?`
-
 ##### If `r` is `Range<Int>`
+* `get (r: Range<Int>) -> Array`
+
 > Returns a subarray of `self` containing the elements in the range `r`.
 
-* `get (r: Range<Int>) -> Array`
 
 #### Examples
 Considering `let array = [1, 2, 3, 4]`
@@ -94,10 +98,11 @@ array.get(0..2)!
 
 ***
 
-### `at (indexes...)`
-> Maps each index in `indexes` to its value in `self`.
+### `at`
 
 * `at (indexes: Int...) -> Array`
+
+> Maps each index in `indexes` to its value in `self`.
 
 #### Example
 ```
@@ -108,10 +113,11 @@ array.at(0, 2)
 
 ***
 
-### `take (n)`
-> Returns the first `n` elements of `self`.
+### `take`
 
 * `take (n: Int) -> Array`
+
+> Returns the first `n` elements of `self`.
 
 #### Example
 ```
@@ -122,10 +128,10 @@ array.take(2)
 
 ***
 
-### `tail (n)`
-> Returns the last `n` elements of `self`.
-
+### `tail`
 * `tail (n: Int) -> Array`
+
+> Returns the last `n` elements of `self`.
 
 #### Example
 ```
@@ -136,10 +142,10 @@ array.tail(2)
 
 ***
 
-### `skip (n)`
-> Returns the subsequence `n..(count - n)` of `self`.
-
+### `skip`
 * `skip (n: Int) -> Array`
+
+> Returns the subsequence `n..(count - n)` of `self`.
 
 #### Example
 ```
@@ -150,10 +156,10 @@ array.skip(1)
 
 ***
 
-### `contains (items...)`
-> Returns `true` if `self` contains `items`, `false` otherwise.
-
+### `contains`
 * `contains <T: Equatable> (item: T...) -> Bool`
+
+> Returns `true` if `self` contains `items`, `false` otherwise.
 
 #### Example
 ```
@@ -167,10 +173,11 @@ array.contains("Z")
 
 ***
 
-### `remove (item)`
-> If `self` contains `item`, removes it.
+### `remove`
 
 * `remove <U: Equatable> (element: U)`
+
+> If `self` contains `item`, removes it.
 
 #### Example
 ```
@@ -178,4 +185,68 @@ let array = ["A", "B", "C", "D"]
 array.remove("B")
 array
 // → ["A", "C", "D"]
+```
+***
+
+### `difference`
+
+* `difference <T: Equatable> (values: Array<T>...) -> Array<T>`
+* `- <T: Equatable> (first: Array<T>, second: Array<T>) -> Array<T>`
+
+> Constructs an array containing all the elements that are in `self` and not in each array in `values`.
+
+#### Example
+```
+let array_1 = [1, 2, 3, 4]
+let array_2 = [4, 5]
+let array_3 = [3, 6, 8]
+array_1.difference(array_2, array_3)
+// → [1, 2]
+
+/* Equivalent to */
+array_1 - array_2 - array_3
+// → [1, 2]
+```
+***
+
+### `intersection`
+
+* `intersection <U: Equatable> (values: Array<U>...) -> Array`
+* `& <T: Equatable> (first: Array<T>, second: Array<T>) -> Array<T>`
+
+> Constructs an array containing all the common elements between `self` and each array in `values`.
+
+#### Example
+```
+let array_1 = [1, 2, 3, 4, 5]
+let array_2 = [4, 5]
+let array_3 = [3, 5, 4]
+array_1.intersection(array_2, array_3)
+// → [4, 5]
+
+/* Equivalent to */
+array_1 & array_2 & array_3
+// → [4, 5]
+```
+
+***
+
+### `union`
+
+* `union <U: Equatable> (values: Array<U>...) -> Array`
+* <code>&#124; <T: Equatable> (first: Array<T>, second: Array<T>) -> Array<T></code>
+
+> Joins `self` and each array in `values`.
+
+#### Example
+```
+let array_1 = [1, 2, 3, 4]
+let array_2 = [4, 5]
+let array_3 = [3, 5, 4]
+array_1.union(array_2, array_3)
+// → [1, 2, 3, 4, 5]
+
+/* Equivalent to */
+array_1 | array_2 | array_3
+// → [1, 2, 3, 4, 5]
 ```
