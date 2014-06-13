@@ -345,6 +345,39 @@ array.min() as Int
 // → 0
 ```
 
+***
+
+### `each`
+
+* `each (call: (Element) -> ())`
+* `each (call: (Int, Element) -> ())`
+
+> Iterates over each element in `self`.
+
+#### Examples
+
+##### Without indexes
+```
+let array = [5, 1, 0, 10]
+array.each { item in println(item) }
+/* Prints → */
+// 5
+// 1
+// 0
+// 10
+```
+
+##### With indexes
+```
+let array = [5, 1, 0, 10]
+array.each { item, index in println(index, item) }
+/* Prints → */
+// (0, 5)
+// (1, 1)
+// (2, 0)
+// (3, 10)
+```
+
 ## Mutating Methods
 
 ### `remove`
