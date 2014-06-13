@@ -17,6 +17,10 @@
   - [Mutating methods](#mutating-methods)
     - [`remove`](#remove)
     - [`shuffle`](#shuffle)
+    - [`pop`](#pop)
+    - [`push`](#push)
+    - [`shift`](#shift)
+    - [`unshift`](#unshift)
 
 ***
 
@@ -453,4 +457,68 @@ let array = ["A", "B", "C", "D"]
 array.shuffle()
 array
 // → ["D", "A", "B", "C"]
+```
+***
+
+### `pop`
+
+* `pop() -> Element`
+
+> Removes `self`'s last element and returns it.
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+array.pop()
+// → "D"
+array
+// → ["A", "B", "C"]
+```
+
+***
+
+### `push`
+
+* `push (newElement: Element)`
+
+> Appends `newElement` to `self`. Equivalent to `append(element)`.
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+array.push("E")
+array
+// → ["A", "B", "C", "D", "E"]
+```
+
+***
+
+### `shift`
+
+* `shift() -> Element`
+
+> Removes `self`'s first element and returns it.
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+array.shift()
+// → "A"
+array
+// → ["B", "C", "D"]
+```
+***
+
+### `unshift`
+
+* `unshift (newElement: Element)`
+
+> Prepends `newElement` to `self`.
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+array.unshift("0")
+array
+// → ["0", "A", "B", "C", "D"]
 ```
