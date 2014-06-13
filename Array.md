@@ -1,11 +1,56 @@
 ## Contents
 * Instance
-  - [Methods](#methods)
+  - [Iteration methods](#iteration-methods)
+    - [`each`](#each)
+  - [Items accessor methods](#items-accessor-methods)
+    - [`first`](#first)
+    - [`last`](#last)
+    - [`get`](#get)
+    - [`at`](#at)
+    - [`take`](#take)
+    - [`tail`](#tail)
+    - [`skip`](#skip)
+    - [`sample`](#sample)
   - [Mutating methods](#mutating-methods)
+    - [`remove`](#remove)
+    - [`shuffle`](#shuffle)
 
 ***
 
-## Methods
+## Iteration methods
+
+### `each`
+
+* `each (call: (Element) -> ())`
+* `each (call: (Int, Element) -> ())`
+
+> Iterates over each element in `self`.
+
+#### Examples
+
+##### Without indexes
+```
+let array = [5, 1, 0, 10]
+array.each { item in println(item) }
+/* Prints → */
+// 5
+// 1
+// 0
+// 10
+```
+
+##### With indexes
+```
+let array = [5, 1, 0, 10]
+array.each { item, index in println(index, item) }
+/* Prints → */
+// (0, 5)
+// (1, 1)
+// (2, 0)
+// (3, 10)
+```
+
+## Items accessor methods
 ### `first`
 
 * `first () -> Element?`
@@ -156,6 +201,24 @@ array.skip(1)
 
 ***
 
+### `sample`
+
+* `sample (size n: Int = 1) -> Array<T>`
+
+> Returns an array of `n` random `self` elements. 
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+array.sample(2)
+// → ["D", "A"]
+```
+
+## Methods
+
+
+***
+
 ### `contains`
 * `contains <T: Equatable> (item: T...) -> Bool`
 
@@ -302,20 +365,7 @@ let array = ["A", "B", "C", "D"]
 array.shuffled()
 // → ["D", "A", "B", "C"]
 ```
-***
 
-### `sample`
-
-* `sample (size n: Int = 1) -> Array<T>`
-
-> Returns an array of `n` random `self` elements. 
-
-#### Example
-```
-let array = ["A", "B", "C", "D"]
-array.sample(2)
-// → ["D", "A"]
-```
 ***
 
 ### `max`
@@ -347,36 +397,6 @@ array.min() as Int
 
 ***
 
-### `each`
-
-* `each (call: (Element) -> ())`
-* `each (call: (Int, Element) -> ())`
-
-> Iterates over each element in `self`.
-
-#### Examples
-
-##### Without indexes
-```
-let array = [5, 1, 0, 10]
-array.each { item in println(item) }
-/* Prints → */
-// 5
-// 1
-// 0
-// 10
-```
-
-##### With indexes
-```
-let array = [5, 1, 0, 10]
-array.each { item, index in println(index, item) }
-/* Prints → */
-// (0, 5)
-// (1, 1)
-// (2, 0)
-// (3, 10)
-```
 
 ## Mutating Methods
 
