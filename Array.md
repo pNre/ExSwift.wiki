@@ -25,6 +25,8 @@
     - [`zip`](#zip)
     - [`shuffled`](#shuffled)
     - [`reject`](#reject)
+    - [`groupBy`](#groupby)
+    - [`countBy`](#countby)
   - [Mutating methods](#mutating-methods)
     - [`remove`](#remove)
     - [`shuffle`](#shuffle)
@@ -428,6 +430,39 @@ array.shuffled()
 let array = [5, 6, 7, 8]
 array.reject{ $0.isEven() }
 // → [5, 7]
+```
+
+***
+
+### `groupBy`
+
+* `groupBy <U> (groupingFunction group: (Element) -> (U)) -> Dictionary<U, Array>`
+
+> Collect `self` into arrays, grouped by the result of `groupingFunction`. 
+
+#### Example
+```
+let array = [5, 6, 7, 8]
+array.groupBy{ value in 
+    return value.isEven() ? "even" : "odd"
+}
+// → ["even": [6, 8], "odd": [5, 7]]
+```
+***
+
+### `countBy`
+
+* `countBy <U> (groupingFunction group: (Element) -> (U)) -> Dictionary<U, Int>`
+
+> Similar to [`groupBy`](#groupby), instead of returning a list of values, returns the number of values for each group.
+
+#### Example
+```
+let array = [5, 6, 7, 8]
+let result = array.countBy{ value -> String in
+    return value.isEven() ? "even" : "odd"
+}
+// → ["even": 2, "odd": 2]
 ```
 
 ## Mutating methods
