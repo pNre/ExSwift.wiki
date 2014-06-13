@@ -9,8 +9,10 @@
     - [`get`](#get)
     - [`at`](#at)
     - [`take`](#take)
+    - [`takeWhile`](#takewhile)
     - [`tail`](#tail)
     - [`skip`](#skip)
+    - [`skipWhile`](#skipwhile)
     - [`sample`](#sample)
   - [Search methods](#search-methods)
     - [`contains`](#contains)
@@ -223,6 +225,21 @@ array.take(2)
 
 ***
 
+### `takeWhile`
+
+* `takeWhile (condition: (Element) -> Bool) -> Array`
+
+> Returns the elements of the array up until an element does not meet the condition.
+
+#### Example
+```
+let array = [1, 2, 3, 4, 5]
+array.takeWhile { $0 < 3 }
+// → [1 , 2]
+```
+
+***
+
 ### `tail`
 * `tail (n: Int) -> Array`
 
@@ -247,6 +264,20 @@ array.tail(2)
 let array = ["A", "B", "C", "D"]
 array.skip(1)
 // → ["B", "C", "D"]
+```
+
+***
+
+### `skipWhile`
+* `skipWhile (condition: (Element) -> Bool) -> Array`
+
+> Skips the elements of the array up until the condition returns false.
+
+#### Example
+```
+let array = [1, 2, 3, 4, 5]
+array.skipWhile { $0 < 3 }
+// → [3, 4, 5]
 ```
 
 ***
