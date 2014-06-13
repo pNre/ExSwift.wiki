@@ -514,9 +514,31 @@ list.reduceRight(+)
 
 ### `implode`
 
+* `implode <C: ExtensibleCollection> (separator: C) -> C?`
+
+> Joins the elements in `self` using `separator`.
+
+#### Example
+```
+let array = ["Hello", "World"]
+array.implode(", ")
+// → "Hello, World"
+```
+
 ***
 
 ### `flatten`
+
+* `flatten <OutType> () -> OutType[]`
+
+> Flattens a nested array.
+
+#### Example
+```
+let array = [1, 2, [3, 4, [5]], 6]
+array.flatten() as Int[]
+// → [1, 2, 3, 4, 5, 6]
+```
 
 ## Mutating methods
 
