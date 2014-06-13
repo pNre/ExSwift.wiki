@@ -12,7 +12,9 @@
     - [`tail`](#tail)
     - [`skip`](#skip)
     - [`sample`](#sample)
-  - [Testing methods]
+  - [Testing methods](#testing-methods)
+    - [`any`](#any)
+    - [`all`](#all)
   - [Filtering methods]
   - [Mutating methods](#mutating-methods)
     - [`remove`](#remove)
@@ -424,8 +426,47 @@ array.min() as Int
 // → 0
 ```
 
+## Testing Methods
+
+### `any`
+
+* `any (call: (Element) -> Bool) -> Bool`
+
+> Executes `call` on each element in `self` and returns `true` if `call` returns `true` for anyone of them.
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+
+/* Positive */
+array.any { $0 == "B" }
+// → true
+
+/* Negative */
+array.any { $0 == "Z" }
+// → false
+```
+
 ***
 
+### `all`
+
+* `all (call: (Element) -> Bool) -> Bool`
+
+> Executes `call` on each element in `self` and returns `true` if `call` returns `true` for each one of them.
+
+#### Example
+```
+let array = [4, 6, 8, 10]
+
+/* Positive */
+array.all { $0.isEven() }
+// → true
+
+/* Negative */
+array.all { $0 < 8 }
+// → false
+```
 
 ## Mutating Methods
 
