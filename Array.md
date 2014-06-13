@@ -12,6 +12,11 @@
     - [`tail`](#tail)
     - [`skip`](#skip)
     - [`sample`](#sample)
+  - [Search methods](#search-methods)
+    - [`contains`](#contains)
+    - [`indexOf`](#indexof)
+    - [`max`](#max)
+    - [`min`](#min)
   - [Testing methods](#testing-methods)
     - [`any`](#any)
     - [`all`](#all)
@@ -19,6 +24,7 @@
     - [`unique`](#unique)
     - [`zip`](#zip)
     - [`shuffled`](#shuffled)
+    - [`reject`](#reject)
   - [Mutating methods](#mutating-methods)
     - [`remove`](#remove)
     - [`shuffle`](#shuffle)
@@ -26,6 +32,10 @@
     - [`push`](#push)
     - [`shift`](#shift)
     - [`unshift`](#unshift)
+  - [Sets methods](#sets-methods)
+    - [`intersection`](#intersection)
+    - [`union`](#union)
+    - [`difference`](#difference)
 
 ***
 
@@ -248,10 +258,7 @@ array.sample(2)
 // → ["D", "A"]
 ```
 
-## Methods
-
-
-***
+## Search methods
 
 ### `contains`
 * `contains <T: Equatable> (item: T...) -> Bool`
@@ -266,86 +273,6 @@ array.contains("A", "C")
 
 array.contains("Z")
 // → false
-```
-
-***
-
-### `difference`
-
-* `difference <T: Equatable> (values: Array<T>...) -> Array<T>`
-* `- <T: Equatable> (first: Array<T>, second: Array<T>) -> Array<T>`
-
-> Constructs an array containing all the elements that are in `self` and not in each array in `values`.
-
-#### Example
-```
-let array_1 = [1, 2, 3, 4]
-let array_2 = [4, 5]
-let array_3 = [3, 6, 8]
-array_1.difference(array_2, array_3)
-// → [1, 2]
-
-/* Equivalent to */
-array_1 - array_2 - array_3
-// → [1, 2]
-```
-***
-
-### `intersection`
-
-* `intersection <U: Equatable> (values: Array<U>...) -> Array`
-* `& <T: Equatable> (first: Array<T>, second: Array<T>) -> Array<T>`
-
-> Constructs an array containing all the common elements between `self` and each array in `values`.
-
-#### Example
-```
-let array_1 = [1, 2, 3, 4, 5]
-let array_2 = [4, 5]
-let array_3 = [3, 5, 4]
-array_1.intersection(array_2, array_3)
-// → [4, 5]
-
-/* Equivalent to */
-array_1 & array_2 & array_3
-// → [4, 5]
-```
-
-***
-
-### `union`
-
-* `union <U: Equatable> (values: Array<U>...) -> Array`
-* <code>&#124; <T: Equatable> (first: Array<T>, second: Array<T>) -> Array<T></code>
-
-> Joins `self` and each array in `values`.
-
-#### Example
-```
-let array_1 = [1, 2, 3, 4]
-let array_2 = [4, 5]
-let array_3 = [3, 5, 4]
-array_1.union(array_2, array_3)
-// → [1, 2, 3, 4, 5]
-
-/* Equivalent to */
-array_1 | array_2 | array_3
-// → [1, 2, 3, 4, 5]
-```
-
-***
-
-### `unique`
-
-* `unique <T: Equatable> () -> Array<T>`
-
-> Returns a new copy of `self` without duplicate values.
-
-#### Example
-```
-let array = [1, 2, 2, 5, 4, 3, 4]
-array.unique()
-// → [1, 2, 3, 4, 5]
 ```
 
 ***
@@ -488,6 +415,21 @@ array.shuffled()
 // → ["D", "A", "B", "C"]
 ```
 
+***
+
+### `reject`
+
+* `reject (exclude: (Element -> Bool)) -> Array`
+
+> Opposite of `filter`. Returns a copy of `self` containing `self`'s items for which `exclude` returns `true`. 
+
+#### Example
+```
+let array = [5, 6, 7, 8]
+array.reject{ $0.isEven() }
+// → [5, 7]
+```
+
 ## Mutating methods
 
 ### `remove`
@@ -582,4 +524,71 @@ let array = ["A", "B", "C", "D"]
 array.unshift("0")
 array
 // → ["0", "A", "B", "C", "D"]
+```
+
+## Sets methods
+
+### `intersection`
+
+* `intersection <U: Equatable> (values: Array<U>...) -> Array`
+* `& <T: Equatable> (first: Array<T>, second: Array<T>) -> Array<T>`
+
+> Constructs an array containing all the common elements between `self` and each array in `values`.
+
+#### Example
+```
+let array_1 = [1, 2, 3, 4, 5]
+let array_2 = [4, 5]
+let array_3 = [3, 5, 4]
+array_1.intersection(array_2, array_3)
+// → [4, 5]
+
+/* Equivalent to */
+array_1 & array_2 & array_3
+// → [4, 5]
+```
+
+***
+
+### `union`
+
+* `union <U: Equatable> (values: Array<U>...) -> Array`
+* <code>&#124; <T: Equatable> (first: Array<T>, second: Array<T>) -> Array<T></code>
+
+> Joins `self` and each array in `values`.
+
+#### Example
+```
+let array_1 = [1, 2, 3, 4]
+let array_2 = [4, 5]
+let array_3 = [3, 5, 4]
+array_1.union(array_2, array_3)
+// → [1, 2, 3, 4, 5]
+
+/* Equivalent to */
+array_1 | array_2 | array_3
+// → [1, 2, 3, 4, 5]
+```
+
+***
+
+
+### `difference`
+
+* `difference <T: Equatable> (values: Array<T>...) -> Array<T>`
+* `- <T: Equatable> (first: Array<T>, second: Array<T>) -> Array<T>`
+
+> Constructs an array containing all the elements that are in `self` and not in each array in `values`.
+
+#### Example
+```
+let array_1 = [1, 2, 3, 4]
+let array_2 = [4, 5]
+let array_3 = [3, 6, 8]
+array_1.difference(array_2, array_3)
+// → [1, 2]
+
+/* Equivalent to */
+array_1 - array_2 - array_3
+// → [1, 2]
 ```
