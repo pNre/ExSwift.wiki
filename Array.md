@@ -2,6 +2,7 @@
 * Instance
   - [Iteration methods](#iteration-methods)
     - [`each`](#each)
+    - [`eachRight`](#eachright)
   - [Items accessor methods](#items-accessor-methods)
     - [`first`](#first)
     - [`last`](#last)
@@ -11,6 +12,8 @@
     - [`tail`](#tail)
     - [`skip`](#skip)
     - [`sample`](#sample)
+  - [Testing methods]
+  - [Filtering methods]
   - [Mutating methods](#mutating-methods)
     - [`remove`](#remove)
     - [`shuffle`](#shuffle)
@@ -39,15 +42,37 @@ array.each { item in println(item) }
 // 10
 ```
 
+***
+
+### `eachRight`
+
+* `eachRight (call: (Element) -> ())`
+* `eachRight (call: (Int, Element) -> ())`
+
+> Iterates over each element in `self` from right to left.
+
+#### Examples
+
+##### Without indexes
+```
+let array = [5, 1, 0, 10]
+array.each { item in println(item) }
+/* Prints → */
+// 10
+// 0
+// 1
+// 5
+```
+
 ##### With indexes
 ```
 let array = [5, 1, 0, 10]
 array.each { item, index in println(index, item) }
 /* Prints → */
-// (0, 5)
-// (1, 1)
-// (2, 0)
 // (3, 10)
+// (2, 0)
+// (1, 1)
+// (0, 5)
 ```
 
 ## Items accessor methods
