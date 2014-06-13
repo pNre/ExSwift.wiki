@@ -27,6 +27,7 @@
     - [`reject`](#reject)
     - [`groupBy`](#groupby)
     - [`countBy`](#countby)
+    - [`reduceRight`](#reduceright)
   - [Mutating methods](#mutating-methods)
     - [`remove`](#remove)
     - [`shuffle`](#shuffle)
@@ -464,6 +465,33 @@ let result = array.countBy{ value -> String in
 }
 // → ["even": 2, "odd": 2]
 ```
+
+***
+
+### `reduceRight`
+
+* `reduceRight <U>(initial: U, combine: (U, Element) -> U) -> U`
+* `reduceRight (combine: (Element, Element) -> Element) -> Element`
+
+> Similar to `reduce`, but the elements are enumerated from right to left.
+
+#### Example
+##### With initial argument
+
+```
+let list = [[0, 1], [2, 3], [4, 5]]
+list.reduceRight(Array<Int>(), { return $0 + $1 });
+// → [4, 5, 2, 3, 0, 1]
+```
+
+##### Without initial argument
+
+```
+let list = ["A", "B", "C"]
+list.reduceRight(+)
+// → "CAB"
+```
+
 
 ## Mutating methods
 
