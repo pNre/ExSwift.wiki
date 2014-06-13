@@ -15,7 +15,10 @@
   - [Testing methods](#testing-methods)
     - [`any`](#any)
     - [`all`](#all)
-  - [Filtering methods]
+  - [Transformation methods](#transformation-methods)
+    - [`unique`](#unique)
+    - [`zip`](#zip)
+    - [`shuffled`](#shuffled)
   - [Mutating methods](#mutating-methods)
     - [`remove`](#remove)
     - [`shuffle`](#shuffle)
@@ -367,35 +370,6 @@ array.indexOf(10)
 // → -1
 ```
 
-***
-
-### `zip`
-
-* `zip (arrays: Array<Any>...) -> Array<Array<Any?>>`
-
-> Creates an array of arrays. The first one, contains the first elements of `self` and the given `arrays`. The second one, contains the second elements of `self` and the given `arrays`, ...
-
-#### Example
-
-```
-[1, 2].zip(["A", "B"])
-// → [[1, "A"], [2, "B"]]
-```
-
-***
-
-### `shuffled`
-
-* `shuffled () -> Array`
-
-> Returns a shuffled copy of `self` using the Fisher-Yates shuffle. 
-
-#### Example
-```
-let array = ["A", "B", "C", "D"]
-array.shuffled()
-// → ["D", "A", "B", "C"]
-```
 
 ***
 
@@ -426,7 +400,7 @@ array.min() as Int
 // → 0
 ```
 
-## Testing Methods
+## Testing methods
 
 ### `any`
 
@@ -468,7 +442,53 @@ array.all { $0 < 8 }
 // → false
 ```
 
-## Mutating Methods
+## Transformation methods
+
+### `unique`
+
+* `unique <T: Equatable> () -> Array<T>`
+
+> Returns a copy of `self` without any duplicate element.
+
+#### Example
+```
+let array = ["A", "B", "A", "B"]
+array.unique() as String[]
+// → ["A", "B"]
+```
+
+
+***
+
+### `zip`
+
+* `zip (arrays: Array<Any>...) -> Array<Array<Any?>>`
+
+> Creates an array of arrays. The first one, contains the first elements of `self` and the given `arrays`. The second one, contains the second elements of `self` and the given `arrays`, ...
+
+#### Example
+
+```
+[1, 2].zip(["A", "B"])
+// → [[1, "A"], [2, "B"]]
+```
+
+***
+
+### `shuffled`
+
+* `shuffled () -> Array`
+
+> Returns a shuffled copy of `self` using the Fisher-Yates shuffle. 
+
+#### Example
+```
+let array = ["A", "B", "C", "D"]
+array.shuffled()
+// → ["D", "A", "B", "C"]
+```
+
+## Mutating methods
 
 ### `remove`
 
