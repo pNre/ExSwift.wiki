@@ -27,7 +27,10 @@
     - [`reject`](#reject)
     - [`groupBy`](#groupby)
     - [`countBy`](#countby)
+    - [`reduce`](#reduce)
     - [`reduceRight`](#reduceright)
+    - [`implode`](#implode)
+    - [`flatten`](#flatten)
   - [Mutating methods](#mutating-methods)
     - [`remove`](#remove)
     - [`shuffle`](#shuffle)
@@ -468,6 +471,21 @@ let result = array.countBy{ value -> String in
 
 ***
 
+### `reduce`
+
+* `reduce (combine: (Element, Element) -> Element) -> Element`
+
+> `Swift.reduce` with initial argument `self[0]`.
+
+#### Example
+```
+let list = [[0, 1], [2, 3], [4, 5]]
+list.reduce { return $0 + $1 }
+// → [0, 1, 2, 3, 4, 5]
+```
+
+***
+
 ### `reduceRight`
 
 * `reduceRight <U>(initial: U, combine: (U, Element) -> U) -> U`
@@ -475,12 +493,12 @@ let result = array.countBy{ value -> String in
 
 > Similar to `reduce`, but the elements are enumerated from right to left.
 
-#### Example
+#### Examples
 ##### With initial argument
 
 ```
 let list = [[0, 1], [2, 3], [4, 5]]
-list.reduceRight(Array<Int>(), { return $0 + $1 });
+list.reduceRight(Array<Int>(), { return $0 + $1 })
 // → [4, 5, 2, 3, 0, 1]
 ```
 
@@ -492,6 +510,13 @@ list.reduceRight(+)
 // → "CAB"
 ```
 
+***
+
+### `implode`
+
+***
+
+### `flatten`
 
 ## Mutating methods
 
