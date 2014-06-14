@@ -77,3 +77,48 @@
 // → 6
 // → 5
 ```
+
+##Math
+
+### `isEven`
+
+* `isEven () -> Bool`
+
+> Returns `true` if `self` is even.
+
+#### Example
+
+```
+4.isEven()
+// → true
+```
+
+### `isOdd`
+
+* `isOdd () -> Bool`
+
+> Returns `true` if `self` is odd.
+
+#### Example
+
+```
+3.isOdd()
+// → true
+```
+
+### `clamp`
+
+* `clamp (range: Range<Int>) -> Int`
+* `clamp (min: Int, max: Int) -> Int`
+
+> Computes the value of self clamped to a range defined by `range` (or `min...max`).
+
+#### Example
+
+```
+5.clamp(0...4)
+// → 4
+
+1.clamp(2...4)
+// → 2
+```
