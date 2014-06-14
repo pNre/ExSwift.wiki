@@ -46,6 +46,12 @@
     - [`difference`](#difference)
 * Class methods
   - [`range`](#range)
+* Operators
+  - [Minus: difference, remotion](#minus)
+  - [And: intersection](#and)
+  - [Or: union](#or)
+  - [Star: multiplication, joining](#star)
+  - [Subscript: subarray, items](#subscript)
 
 # Instance Methods
 ## Iteration methods
@@ -748,3 +754,6 @@ array_1 - array_2 - array_3
 Array<Int>.range(0...2)
 // → [0, 1, 2]
 ```
+
+#Operators
+
