@@ -93,6 +93,8 @@
 // → true
 ```
 
+***
+
 ### `isOdd`
 
 * `isOdd () -> Bool`
@@ -105,6 +107,8 @@
 3.isOdd()
 // → true
 ```
+
+***
 
 ### `clamp`
 
@@ -121,4 +125,97 @@
 
 1.clamp(2...4)
 // → 2
+```
+
+***
+
+### `abs`
+
+* `abs () -> Int`
+
+> Computes the absolute value of `self`.
+
+#### Example
+
+```
+(-2).abs()
+// → 2
+
+1.abs()
+// → 1
+```
+
+***
+
+### `gcd`
+
+* `gcd (n: Int) -> Int`
+
+> Computes the greatest common divisor of `self` and `n`.
+
+#### Example
+
+```
+6.gcd(3)
+// → 3
+```
+
+***
+
+### `lcm`
+
+* `lcm (n: Int) -> Int`
+
+> Computes the least common multiple of `self` and `n`.
+
+#### Example
+
+```
+3.lcm(4)
+// → 12
+```
+
+***
+
+### `isIn`
+
+* `isIn (range: Range<Int>, strict: Bool = false) -> Bool`
+
+> If `strict` is true checks that `range.startIndex < self < range.endIndex - 1`, otherwise, `range.startIndex <= self <= range.endIndex - 1`.
+
+#### Example
+
+```
+5.isIn(4..10)
+// → true
+```
+
+##Conversion
+
+### `digits`
+
+* `digits () -> Array<Int>`
+
+> Returns an array of integers where each element is a digit of `self`.
+
+#### Example
+
+```
+512.digits()
+// → [5, 1, 2]
+```
+
+#Class methods
+
+### `random`
+
+* `random(min: Int = 0, max: Int) -> Int`
+
+> Returns a random integer between `min` and `max` (inclusive).
+
+#### Example
+
+```
+Int.random(min: 5, max: 10)
+// → 6
 ```
