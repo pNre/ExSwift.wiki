@@ -167,6 +167,17 @@ String.random(6)
 #Operators
 ##Subscript
 ##Star
+
+* `* (first: String, n: Int) -> String`
+
+> Returns a new string by repeating `first`, `n` times.
+
+####Example
+```
+"Ab" * 3
+// → AbAbAb
+```
+
 ##Matching
 
 * `=~ (string: String, pattern: String) -> Bool`
@@ -183,4 +194,3 @@ String.random(6)
 * <code>|~ (strings: String[], options: (pattern: String, ignoreCase: Bool)) -> Bool</code>
 
 > Returns `true` if any string in `strings` matches `pattern`. 
-
