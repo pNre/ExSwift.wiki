@@ -10,6 +10,13 @@
 
 > Length of `self`.
 
+#### Example
+
+```
+"Hello".length
+// → 5
+```
+
 #Instance methods
 #Class methods
 #Operators
