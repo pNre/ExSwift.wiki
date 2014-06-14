@@ -139,6 +139,18 @@ string[range.location..(range.location + range.length)]
 
 ##Misc
 
+### `explode`
+* `explode (separator: Character) -> String[]`
+
+> Returns an array of strings, each of which is a substring of `self` formed by splitting it on `separator`.
+
+#### Example
+
+```
+"Hello World".explode(" ")
+// → ["Hello", "World"]
+```
+
 #Class methods
 ### `random`
 * `func random (var length len: Int = 0, charset: String = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789") -> String`
