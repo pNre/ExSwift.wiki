@@ -6,19 +6,16 @@
     - [`at`](#at)
   - [Pattern matching](#pattern-matching)
     - [`matches`](#matches)
-
-  - [`capitalized`](#capitalized)
-  - [`ltrimmed`](#ltrimmed)
-  - [`rtrimmed`](#rtrimmed)
-  - [`trimmed`](#trimmed)
-
-  - [`insert`](#insert)
-
-  - [`explode`](#explode)
-
+  - [Editing](#editing)
+    - [`capitalized`](#capitalized)
+    - [`ltrimmed`](#ltrimmed)
+    - [`rtrimmed`](#rtrimmed)
+    - [`trimmed`](#trimmed)
+    - [`insert`](#insert)
+  - [Misc](#misc)
+    - [`explode`](#explode)
 * Class methods
   - [`random`](#random)
-
 * Operators
   - [`Subscript`](#subscript)
   - [`Star`](#star)
@@ -70,7 +67,7 @@ string[range.location..(range.location + range.length)]
 // → 31
 ```
 
-***
+##Editing
 
 ### `capitalized`
 * `capitalized () -> String`
@@ -125,6 +122,22 @@ string[range.location..(range.location + range.length)]
 " \nCiao \n".trimmed()
 // → Ciao
 ```
+
+***
+
+### `insert`
+* `insert (index: Int, _ string: String) -> String`
+
+> Inserts `string` before the character at the given `index`.
+
+#### Example
+
+```
+"Heo".insert(2, "ll")
+// → Hello
+```
+
+##Misc
 
 #Class methods
 ### `random`
