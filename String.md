@@ -153,7 +153,7 @@ string[range.location..(range.location + range.length)]
 
 #Class methods
 ### `random`
-* `func random (var length len: Int = 0, charset: String = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789") -> String`
+* `random (var length len: Int = 0, charset: String = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789") -> String`
 
 > Returns a string of length `len` using random characters from `charset`.
 
@@ -168,3 +168,22 @@ String.random(6)
 ##Subscript
 ##Star
 ##Matching
+
+* `=~ (string: String, pattern: String) -> Bool`
+
+> Returns `true` if `string` matches `pattern`. (This function is case sensitive).
+
+* `=~ (string: String, options: (pattern: String, ignoreCase: Bool)) -> Bool`
+
+> Returns `true` if `string` matches `options.pattern`. If `options.ignoreCase` is `true` the matching is done case-insensitively.
+
+* `=~ (strings: String[], pattern: String) -> Bool`
+
+> Returns `true` if all the strings in `strings` match `pattern`. 
+
+* `=~ (strings: String[], options: (pattern: String, ignoreCase: Bool)) -> Bool`
+
+> Returns `true` if all the strings in `strings` match `pattern` with `options`. 
+
+* <code>&#124;~ (strings: String[], pattern: String) -> Bool</code>
+* <code>|~ (strings: String[], options: (pattern: String, ignoreCase: Bool)) -> Bool</code>
