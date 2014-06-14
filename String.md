@@ -70,6 +70,8 @@ string[range.location..(range.location + range.length)]
 // → 31
 ```
 
+***
+
 ### `capitalized`
 * `capitalized () -> String`
 
@@ -81,6 +83,8 @@ string[range.location..(range.location + range.length)]
 "ciao".capitalized()
 // → Ciao
 ```
+
+***
 
 ### `ltrimmed`
 * `ltrimmed () -> String`
@@ -94,6 +98,8 @@ string[range.location..(range.location + range.length)]
 // → Ciao
 ```
 
+***
+
 ### `rtrimmed`
 * `rtrimmed () -> String`
 
@@ -105,6 +111,8 @@ string[range.location..(range.location + range.length)]
 "Ciao \n".rtrimmed()
 // → Ciao
 ```
+
+***
 
 ### `trimmed`
 * `trimmed () -> String`
