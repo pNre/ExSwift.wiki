@@ -70,5 +70,29 @@ string[range.location..(range.location + range.length)]
 // → 31
 ```
 
+### `capitalized`
+* `capitalized () -> String`
+
+> `self` with the first character changed to its corresponding uppercase value.
+
+#### Example
+
+```
+"ciao".capitalized()
+// → Ciao
+```
+
 #Class methods
+### `random`
+* `func random (var length len: Int = 0, charset: String = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789") -> String`
+
+> Returns a string of length `len` using random characters from `charset`.
+
+#### Example
+
+```
+String.random(6)
+// → fi30Xw
+```
+
 #Operators
