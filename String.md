@@ -166,6 +166,11 @@ String.random(6)
 
 #Operators
 ##Subscript
+
+* `subscript (range: Range<Int>) -> String?`
+* `subscript (indexes: Int...) -> String[]`
+* `subscript (index: Int) -> String?`
+
 ##Star
 
 * `* (first: String, n: Int) -> String`
