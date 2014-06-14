@@ -35,5 +35,19 @@
 ```
 
 #Instance methods
+### `at`
+
+* `at (indexes: Int...) -> String[]`
+
+> Returns an array of characters at `indexes` in `self`.
+
+#### Example
+
+```
+let str = "This is a string"
+str.at(2, 3, 5)
+// → ["i", "s", "i"]
+```
+
 #Class methods
 #Operators
