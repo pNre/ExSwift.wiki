@@ -2,8 +2,10 @@
 * Properties
   - [`length`](#length)
 * Instance methods
-  - [`at`](#at)
-  - [`matches`](#matches)
+  - [Sub-strings](#sub-strings)
+    - [`at`](#at)
+  - [Pattern matching](#pattern-matching)
+    - [`matches`](#matches)
 
   - [`capitalized`](#capitalized)
   - [`ltrimmed`](#ltrimmed)
@@ -35,6 +37,7 @@
 ```
 
 #Instance methods
+##Sub-strings
 ### `at`
 
 * `at (indexes: Int...) -> String[]`
@@ -47,6 +50,24 @@
 let str = "This is a string"
 str.at(2, 3, 5)
 // → ["i", "s", "i"]
+```
+
+##Pattern matching
+### `matches`
+
+* `matches (pattern: String, ignoreCase: Bool = false) -> NSTextCheckingResult[]?`
+
+> Creates an `NSRegularExpression` object with `pattern` and returns all the matches in `self`.
+
+#### Example
+
+```
+let string = "AB[31]"
+let matches = string.matches("\\d+")!
+let range = matches[0].rangeAtIndex(0)
+
+string[range.location..(range.location + range.length)]
+// → 31
 ```
 
 #Class methods
