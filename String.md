@@ -168,8 +168,16 @@ String.random(6)
 ##Subscript
 
 * `subscript (range: Range<Int>) -> String?`
+
+> Returns a substring of `self` in the given `range`.
+
 * `subscript (indexes: Int...) -> String[]`
+
+> Equivalent to [`at`](#at).
+
 * `subscript (index: Int) -> String?`
+
+> Returns the char at position `index` in `self`.
 
 ##Star
 
