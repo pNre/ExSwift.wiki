@@ -82,6 +82,42 @@ string[range.location..(range.location + range.length)]
 // → Ciao
 ```
 
+### `ltrimmed`
+* `ltrimmed () -> String`
+
+> Strip whitespace from the beginning of a string.
+
+#### Example
+
+```
+" \nCiao".ltrimmed()
+// → Ciao
+```
+
+### `rtrimmed`
+* `rtrimmed () -> String`
+
+> Strip whitespace from the end of a string.
+
+#### Example
+
+```
+"Ciao \n".rtrimmed()
+// → Ciao
+```
+
+### `trimmed`
+* `trimmed () -> String`
+
+> Strip whitespace from the beginning and end of a string.
+
+#### Example
+
+```
+" \nCiao \n".trimmed()
+// → Ciao
+```
+
 #Class methods
 ### `random`
 * `func random (var length len: Int = 0, charset: String = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789") -> String`
@@ -96,3 +132,6 @@ String.random(6)
 ```
 
 #Operators
+##Subscript
+##Star
+##Matching
