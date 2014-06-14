@@ -769,9 +769,22 @@ Array<Int>.range(0...2)
 > Performs the [`difference`](#difference): `first - [second]`.
 
 ##And
+* `& <T: Equatable> (first: Array<T>, second: Array<T>) -> Array<T>`
+
+> Performs the [`intersection`](#intersection): `first & second`.
 
 ##Or
+* <code>&#124; <T: Equatable> (first: Array<T>, second: Array<T>) -> Array<T></code>
+
+> Performs the [`union`](#union): <code>first &#124; second</code>.
 
 ##Star
+* `* <ItemType> (array: ItemType[], n: Int) -> ItemType[]`
+
+> Returns an Array containing the elements of `array` repeated `n` times.
+
+* `* (array: String[], separator: String) -> String`
+
+> Equivalent to `array.implode(separator)`.
 
 ##Subscript
