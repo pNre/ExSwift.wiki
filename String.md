@@ -17,9 +17,9 @@
 * Class methods
   - [`random`](#random)
 * Operators
-  - [`Subscript`](#subscript)
-  - [`Star`](#star)
-  - [`Matching`](#matching)
+  - [*Subscript*](#subscript)
+  - [*Star*](#star)
+  - [*Matching*](#matching)
 
 #Properties
 ### `length`
