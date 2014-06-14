@@ -47,11 +47,11 @@
 * Class methods
   - [`range`](#range)
 * Operators
-  - [Minus: difference, remotion](#minus)
-  - [And: intersection](#and)
-  - [Or: union](#or)
-  - [Star: multiplication, joining](#star)
-  - [Subscript: subarray, items](#subscript)
+  - [*Minus*: difference](#minus)
+  - [*And*: intersection](#and)
+  - [*Or*: union](#or)
+  - [*Star*: multiplication, joining](#star)
+  - [*Subscript*: subarray, items](#subscript)
 
 # Instance Methods
 ## Iteration methods
@@ -756,4 +756,22 @@ Array<Int>.range(0...2)
 ```
 
 #Operators
+##Minus
 
+##### If the second argument is an Array
+* `- <T: Equatable> (first: Array<T>, second: Array<T>) -> Array<T>`
+
+> Performs the [`difference`](#difference): `first - second`.
+
+##### If the second argument is an Element of Array
+* `- <T: Equatable> (first: Array<T>, second: T) -> Array<T>`
+
+> Performs the [`difference`](#difference): `first - [second]`.
+
+##And
+
+##Or
+
+##Star
+
+##Subscript
