@@ -1,5 +1,5 @@
-## Contents
-* Instance
+# Contents
+* Instance methods
   - [Iteration methods](#iteration-methods)
     - [`each`](#each)
     - [`eachRight`](#eachright)
@@ -44,9 +44,10 @@
     - [`intersection`](#intersection)
     - [`union`](#union)
     - [`difference`](#difference)
+* Class methods
+  - [`range`](#range)
 
-***
-
+# Instance Methods
 ## Iteration methods
 
 ### `each`
@@ -732,4 +733,18 @@ array_1.difference(array_2, array_3)
 /* Equivalent to */
 array_1 - array_2 - array_3
 // → [1, 2]
+```
+
+# Class Methods
+
+### `range`
+
+* `range <U: ForwardIndex> (range: Range<U>) -> Array<U>`
+
+> Given a range (`range`), returns an array containing the elements of that range. 
+
+#### Example
+```
+Array<Int>.range(0...2)
+// → [0, 1, 2]
 ```
