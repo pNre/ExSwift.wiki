@@ -2,6 +2,7 @@
 * Instance methods
   - [`abs`](#abs)
   - [`sqrt`](#sqrt)
+  - [`digits`](#digits)
 * Class methods
   - [`random`](#random)
 
@@ -34,6 +35,22 @@ f.abs()
 let f = 9.0
 f.sqrt()
 // → 3
+```
+
+***
+
+### `digits`
+
+* `digits () -> (integerPart: Int[], fractionalPart: Int[])`
+
+> Returns couple of `Int[]`: integer and fractional part of `self`.
+
+#### Example
+
+```
+let f = 3.120
+f.digits()
+// → ([3], [1, 1, 9, ...])
 ```
 
 #Class methods
