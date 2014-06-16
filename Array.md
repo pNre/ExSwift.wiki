@@ -324,9 +324,9 @@ array.contains("Z")
 
 ### `indexOf`
 
-* `indexOf <T: Equatable> (item: T) -> Int`
+* `indexOf <T: Equatable> (item: T) -> Int?`
 
-> If `self` contains any `item`, returns the index of the first one, `-1` if `item` is not in `self`.
+> If `self` contains any `item`, returns the index of the first one, `nil` if `item` is not in `self`.
 
 #### Example
 
@@ -334,21 +334,21 @@ array.contains("Z")
 let array = [5, 6, 7]
 
 /* array contains 7 */
-array.indexOf(7)
+array.indexOf(7)!
 // → 2
 
 /* array does not contain 10 */
 array.indexOf(10)
-// → -1
+// → nil
 ```
 
 ***
 
 ### `lastIndexOf`
 
-* `lastIndexOf <U: Equatable> (item: U) -> Int`
+* `lastIndexOf <U: Equatable> (item: U) -> Int?`
 
-> If `self` contains any `item`, returns the index of the last one, `-1` if `item` is not in `self`.
+> If `self` contains any `item`, returns the index of the last one, `nil` if `item` is not in `self`.
 
 #### Example
 
@@ -356,12 +356,12 @@ array.indexOf(10)
 let array = [5, 6, 7, 2, 7]
 
 /* array contains 7 */
-array.lastIndexOf(7)
+array.lastIndexOf(7)!
 // → 4
 
 /* array does not contain 10 */
 array.lastIndexOf(10)
-// → -1
+// → nil
 ```
 
 ***
