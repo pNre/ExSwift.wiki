@@ -815,6 +815,6 @@ Array<Int>.range(0...2)
 
 > Returns an array containing the elements of `self` whose indexes are in the range `range`.
 
-* `subscript (indexes: Int...) -> Array`, e.g. `[1, 3, 5]`
+* `subscript (first: Int, second: Int, rest: Int...) -> Array`, e.g. `[1, 3, 5]`
 
-> Returns an array containing the elements of `self` at indexes `indexes`.
+> Returns an array containing the elements of `self` at indexes `first`, `second` and `indexes`.
