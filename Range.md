@@ -4,6 +4,8 @@
   - [`each`](#each)
 * Class methods
   - [`random`](#random)
+* Operators
+  - [*Equality*](#equality)
 
 #Instance methods
 ### `times`
@@ -55,3 +57,9 @@ println(items)
 Range.random(min: 5, max: 10)
 // → 6..8
 ```
+
+#Operators
+##Equality
+* `== <U: ForwardIndex> (first: Range<U>, second: Range<U>) -> Bool`
+ 
+> Checks if `first` and `second` are the same range: `first.startIndex == second.startIndex && first.endIndex == second.endIndex`.
