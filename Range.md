@@ -17,7 +17,7 @@
 
 #### Example
 
-```
+```swift
 var count = 0
 (2..4).times{ count++; return }
 println(count)
@@ -34,7 +34,7 @@ println(count)
 
 #### Example
 
-```
+```swift
 var items = Int[]()
 (0..2).each {
     items.append($0)
@@ -53,7 +53,7 @@ println(items)
 
 #### Example
 
-```
+```swift
 Range.random(min: 5, max: 10)
 // → 6..8
 ```
