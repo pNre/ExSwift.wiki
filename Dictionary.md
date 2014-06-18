@@ -128,7 +128,7 @@ dictionary.all { key, value -> Bool in key == "A" }
 
 * `difference <V: Equatable> (dictionaries: Dictionary<KeyType, V>...) -> Dictionary<KeyType, V>`
 
-> Computes the difference between `self` and the input `dictionaries`, by keys.
+> Returns the couples `(key, value)` in `self` for every `key` that is not in any of the `dictionaries`.
 
 #### Example
 ```swift
@@ -137,4 +137,36 @@ let dictionary2 = [ "A": 1 ]
 
 let diff1 = dictionary1.difference(dictionary2)
 // → [C: 3, B: 2]
+```
+***
+###`union`
+
+* `union (dictionaries: Dictionary<KeyType, ValueType>...) -> Dictionary<KeyType, ValueType>`
+
+> Computes the union of `self` and the input `dictionaries`, by keys.
+
+#### Example
+```swift
+let dictionary1 = [ "A": 1, "B": 2, "C": 3 ]
+let dictionary2 = [ "A": 1 ]
+let dictionary3 = [ "D": 4 ]
+
+dictionary1.union(dictionary2, dictionary3)
+// → [A: 1, B:2, C: 3, D: 4]
+```
+***
+###`intersection`
+
+* `intersection <K, V where K: Equatable, V: Equatable> (dictionaries: Dictionary<K, V>...) -> Dictionary<K, V>`
+
+> Computes the intersection of `self` and the input `dictionaries`, by keys.
+
+#### Example
+```swift
+let dictionary1 = [ "A": 1, "B": 2, "C": 3 ]
+let dictionary2 = [ "A": 1 ]
+let dictionary3 = [ "D": 4 ]
+
+dictionary1.intersection(dictionary2)
+// → [ A: 1 ]
 ```
