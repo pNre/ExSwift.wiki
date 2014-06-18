@@ -1,9 +1,9 @@
 # Contents
 * Instance methods
-  - [Iteration methods](#iteration-methods)
+  - [Iteration](#iteration)
     - [`each`](#each)
     - [`eachRight`](#eachright)
-  - [Items accessor methods](#items-accessor-methods)
+  - [Items accessing](#items-accessing)
     - [`first`](#first)
     - [`last`](#last)
     - [`get`](#get)
@@ -14,16 +14,16 @@
     - [`skip`](#skip)
     - [`skipWhile`](#skipwhile)
     - [`sample`](#sample)
-  - [Search methods](#search-methods)
+  - [Searching](#searching)
     - [`contains`](#contains)
     - [`indexOf`](#indexof)
     - [`lastIndexOf`](#lastindexof)
     - [`max`](#max)
     - [`min`](#min)
-  - [Testing methods](#testing-methods)
+  - [Items testing](#items-testing)
     - [`any`](#any)
     - [`all`](#all)
-  - [Transformation methods](#transformation-methods)
+  - [Transformation](#transformation)
     - [`unique`](#unique)
     - [`zip`](#zip)
     - [`shuffled`](#shuffled)
@@ -34,6 +34,9 @@
     - [`reduceRight`](#reduceright)
     - [`implode`](#implode)
     - [`flatten`](#flatten)
+    - [`partition`](#partition)
+    - [`partitionAll`](#partitionall)
+    - [`partitionBy`](#partitionby)
   - [Mutating methods](#mutating-methods)
     - [`remove`](#remove)
     - [`shuffle`](#shuffle)
@@ -41,7 +44,7 @@
     - [`push`](#push)
     - [`shift`](#shift)
     - [`unshift`](#unshift)
-  - [Sets methods](#sets-methods)
+  - [Sets](#sets)
     - [`intersection`](#intersection)
     - [`union`](#union)
     - [`difference`](#difference)
@@ -55,7 +58,7 @@
   - [*Subscript*: subarray, items](#subscript)
 
 # Instance Methods
-## Iteration methods
+## Iteration
 
 ### `each`
 
@@ -110,7 +113,7 @@ array.each { item, index in println(index, item) }
 // (0, 5)
 ```
 
-## Items accessor methods
+## Items accessing
 ### `first`
 
 * `first () -> Element?`
@@ -303,7 +306,7 @@ array.sample(2)
 // → ["D", "A"]
 ```
 
-## Search methods
+## Searching
 
 ### `contains`
 * `contains <T: Equatable> (item: T...) -> Bool`
@@ -393,7 +396,7 @@ array.min() as Int
 // → 0
 ```
 
-## Testing methods
+## Items testing
 
 ### `any`
 
@@ -435,7 +438,7 @@ array.all { $0 < 8 }
 // → false
 ```
 
-## Transformation methods
+## Transformation
 
 ### `unique`
 
@@ -696,7 +699,7 @@ array
 // → ["0", "A", "B", "C", "D"]
 ```
 
-## Sets methods
+## Sets
 
 ### `intersection`
 
