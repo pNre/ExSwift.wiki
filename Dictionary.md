@@ -32,7 +32,7 @@
 
 # Instance Methods
 ## Iteration
-### each
+### `each`
 
 * `each (eachFunction each: (KeyType, ValueType) -> ())`
 
@@ -48,4 +48,20 @@ dictionary.each { key, value in println(key, value) }
 // (A, 1)
 // (B, 2)
 // (C, 3)
+```
+
+## Items accessing
+### `has`
+
+* `has (key: KeyType) -> Bool`
+
+> Returns `true` if `key` is in `self`, `false` otherwise. 
+
+#### Examples
+
+##### Without indexes
+```swift
+let dictionary = ["A": 1, "B": 2, "C": 3]
+dictionary.has("A")
+// → true
 ```
