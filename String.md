@@ -28,7 +28,7 @@
 
 #### Example
 
-```
+```swift
 "Hello".length
 // → 5
 ```
@@ -43,7 +43,7 @@
 
 #### Example
 
-```
+```swift
 let str = "This is a string"
 str.at(2, 3, 5)
 // → ["i", "s", "i"]
@@ -58,7 +58,7 @@ str.at(2, 3, 5)
 
 #### Example
 
-```
+```swift
 let string = "AB[31]"
 let matches = string.matches("\\d+")!
 let range = matches[0].rangeAtIndex(0)
@@ -76,7 +76,7 @@ string[range.location..(range.location + range.length)]
 
 #### Example
 
-```
+```swift
 "ciao".capitalized()
 // → Ciao
 ```
@@ -90,7 +90,7 @@ string[range.location..(range.location + range.length)]
 
 #### Example
 
-```
+```swift
 " \nCiao".ltrimmed()
 // → Ciao
 ```
@@ -104,7 +104,7 @@ string[range.location..(range.location + range.length)]
 
 #### Example
 
-```
+```swift
 "Ciao \n".rtrimmed()
 // → Ciao
 ```
@@ -118,7 +118,7 @@ string[range.location..(range.location + range.length)]
 
 #### Example
 
-```
+```swift
 " \nCiao \n".trimmed()
 // → Ciao
 ```
@@ -132,7 +132,7 @@ string[range.location..(range.location + range.length)]
 
 #### Example
 
-```
+```swift
 "Heo".insert(2, "ll")
 // → Hello
 ```
@@ -146,7 +146,7 @@ string[range.location..(range.location + range.length)]
 
 #### Example
 
-```
+```swift
 "Hello World".explode(" ")
 // → ["Hello", "World"]
 ```
@@ -159,7 +159,7 @@ string[range.location..(range.location + range.length)]
 
 #### Example
 
-```
+```swift
 String.random(6)
 // → fi30Xw
 ```
@@ -186,7 +186,7 @@ String.random(6)
 > Returns a new string by repeating `first`, `n` times.
 
 ####Example
-```
+```swift
 "Ab" * 3
 // → AbAbAb
 ```
