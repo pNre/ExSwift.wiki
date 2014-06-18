@@ -11,3 +11,4 @@ A set of Swift extensions for standard types and classes.
 * [Range](Range)
 
 ## Utilities
+* [ExSwift](ExSwift)
