@@ -86,6 +86,26 @@ dictionary.pick("A", "C")
 ```
 
 ## Items testing
+
+### `any`
+
+* `any (test: (KeyType, ValueType) -> (Bool)) -> Bool`
+
+> Executes `test` on each `(key, value)` in `self` and returns `true` if `test` returns `true` for any couple, `false` otherwise.
+
+#### Example
+```swift
+let dictionary = ["A": 1, "B": 2, "C": 3, "D": 4]
+
+dictionary.any { key, value -> Bool in value < 0 }
+// → false
+
+dictionary.any { key, value -> Bool in key == "A" }
+// → true
+```
+
+***
+
 ### `all`
 
 * `all (test: (KeyType, ValueType) -> (Bool)) -> Bool`
@@ -103,19 +123,18 @@ dictionary.all { key, value -> Bool in key == "A" }
 // → false
 ```
 
-### `any`
+##Sets
+###`difference`
 
-* `any (test: (KeyType, ValueType) -> (Bool)) -> Bool`
+* `difference <V: Equatable> (dictionaries: Dictionary<KeyType, V>...) -> Dictionary<KeyType, V>`
 
-> Executes `test` on each `(key, value)` in `self` and returns `true` if `test` returns `true` for any couple, `false` otherwise.
+> Computes the difference between `self` and the input `dictionaries`, by keys.
 
 #### Example
 ```swift
-let dictionary = ["A": 1, "B": 2, "C": 3, "D": 4]
+let dictionary1 = [ "A": 1, "B": 2, "C": 3 ]
+let dictionary2 = [ "A": 1 ]
 
-dictionary.any { key, value -> Bool in value < 0 }
-// → false
-
-dictionary.any { key, value -> Bool in key == "A" }
-// → true
+let diff1 = dictionary1.difference(dictionary2)
+// → [C: 3, B: 2]
 ```
