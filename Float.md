@@ -15,7 +15,7 @@
 
 #### Example
 
-```
+```swift
 let f = -10.0
 f.abs()
 // → 10.0
@@ -31,7 +31,7 @@ f.abs()
 
 #### Example
 
-```
+```swift
 let f = 9.0
 f.sqrt()
 // → 3
@@ -47,7 +47,7 @@ f.sqrt()
 
 #### Example
 
-```
+```swift
 let f = 3.120
 f.digits()
 // → ([3], [1, 1, 9, ...])
@@ -63,7 +63,7 @@ f.digits()
 
 #### Example
 
-```
+```swift
 Float.random(min: 5, max: 10)
 // → 5.302852
 ```
