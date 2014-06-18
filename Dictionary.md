@@ -4,7 +4,7 @@
     - [`each`](#each)
   - [Items accessing](#items-accessing)
     - [`has`](#has)
-    - [`pick`, `at`](#pick)
+    - [`pick`, `at`](#pick-at)
   - [Items testing](#items-testing)
     - [`any`](#any)
     - [`all`](#all)
