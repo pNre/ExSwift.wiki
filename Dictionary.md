@@ -84,3 +84,38 @@ let dictionary = ["A": 1, "B": 2, "C": 3, "D": 4]
 dictionary.pick("A", "C")
 // → ["A": 1, "C": 3]
 ```
+
+## Items testing
+### `all`
+
+* `all (test: (KeyType, ValueType) -> (Bool)) -> Bool`
+
+> Executes `test` on each `(key, value)` in `self` and returns `true` if `test` returns `true` for each couple, `false` otherwise.
+
+#### Example
+```swift
+let dictionary = ["A": 1, "B": 2, "C": 3, "D": 4]
+
+dictionary.all { key, value -> Bool in value > 0 }
+// → true
+
+dictionary.all { key, value -> Bool in key == "A" }
+// → false
+```
+
+### `any`
+
+* `any (test: (KeyType, ValueType) -> (Bool)) -> Bool`
+
+> Executes `test` on each `(key, value)` in `self` and returns `true` if `test` returns `true` for any couple, `false` otherwise.
+
+#### Example
+```swift
+let dictionary = ["A": 1, "B": 2, "C": 3, "D": 4]
+
+dictionary.any { key, value -> Bool in value < 0 }
+// → false
+
+dictionary.any { key, value -> Bool in key == "A" }
+// → true
+```
