@@ -219,3 +219,69 @@ let mapped = dictionary.mapValues(mapFunction: { return $1 + 1 })
 println(mapped) 
 // → [A: 2, B: 3, C: 4]
 ```
+***
+
+###`reduce`
+
+* `reduce <U> (initial: U, combine: (U, Element) -> U) -> U`
+
+> Equivalent to `Swift.reduce(self, initial, combine)`.
+
+#### Example
+```swift
+let dictionary = [ "A": 1, "B": 2, "C": 3 ]
+
+let reduced = dictionary.reduce(Dictionary<Int, String>(), {
+    (var initial: Dictionary<Int, String>, couple: (String, Int)) in
+    initial.updateValue(couple.0, forKey: couple.1)
+    return initial
+})
+
+// → [2: B, 3: C, 1: A]
+```
+***
+
+###`groupBy`
+
+* `groupBy <T> (groupingFunction group: (KeyType, ValueType) -> T) -> Dictionary<T, Array<ValueType>>`
+
+> Creates a dictionary composed of keys generated from the results of running each element of `self` through `groupingFunction`. The corresponding value of each key is an array of the elements responsible for generating the key.
+
+#### Example
+```swift
+let group = [
+    "A": 2,
+    "B": 4,
+    "C": 5
+]
+
+let g = group.groupBy(groupingFunction: {
+    (key: String, value: Int) -> Bool in
+    return (value % 2 == 0)
+})
+
+// → [false: [5], true: [2, 4]]
+```
+***
+
+###`countBy`
+
+* `countBy <T> (groupingFunction group: (KeyType, ValueType) -> (T)) -> Dictionary<T, Int>`
+
+> Similar to [`groupBy`](#groupby). Instead of returning a list of values, returns the number of values for each group.
+
+#### Example
+```swift
+let group = [
+    "A": 2,
+    "B": 4,
+    "C": 5
+]
+
+let g = group.countBy(groupingFunction: {
+    (key: String, value: Int) -> Bool in
+    return (value % 2 == 0)
+})
+
+// → [false: 1, true: 2]
+```
