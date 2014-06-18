@@ -52,6 +52,43 @@ greet("People")
 
 ###`partial`
 
+* `partial <P, T> (function: (P...) -> T, _ parameters: P...) -> ((P...) -> T)`
+
+> Creates a function that, when called, invokes `function` with any additional partial arguments prepended to those provided to the new function.
+
+#### Example
+```swift
+let add = {
+    (params: Int...) -> Int in
+    return params.reduce(0, { return $0 + $1 })
+}
+
+let add5 = Ex.partial(add, 5)
+
+add5(10)
+// → 15
+
+add5(1, 2)
+// → 8
+```
+
 ***
 
 ###`bind`
+
+* `bind <P, T> (function: (P...) -> T, _ parameters: P...) -> (Void -> T)`
+
+> Creates a function that, when called, invokes `function` with `parameters`.
+
+#### Example
+```swift
+let concat = {
+    (params: String...) -> String in
+    return params.implode(" ")!
+}
+
+let helloWorld = Ex.bind(concat, "Hello", "World")
+
+helloWorld()
+// → Hello World
+```
