@@ -1,5 +1,5 @@
 # Contents
-* Instance methods
+* [Instance methods](#instance-methods)
   - [Iteration](#iteration)
     - [`each`](#each)
   - [Items accessing](#items-accessing)
@@ -23,9 +23,7 @@
     - [`shift`](#shift) 
   - [More](#more)
     - [`isEmpty`](#isempty)
-    - [`merge`](#merge)
-
-* Operators
+* [Operators](#operators)
   - [*Minus*: difference](#minus)
   - [*And*: intersection](#and)
   - [*Or*: union](#or)
@@ -284,4 +282,35 @@ let g = group.countBy(groupingFunction: {
 })
 
 // → [false: 1, true: 2]
+```
+
+##Mutating methods
+###`shift`
+
+* `shift () -> (KeyType, ValueType)`
+
+> Removes a `key, value` pair from self and returns it as tuple.
+
+#### Example
+```swift
+let dictionary = [ "A": 1, "B": 2, "C": 3 ]
+dictionary.shift()
+// → (B, 2)
+```
+
+##More
+
+###`isEmpty`
+
+* `isEmpty () -> Bool`
+
+> Returns `true` if self doesn't contain any key, `false` otherwise.
+
+#### Example
+```swift
+[ "A": 1, "B": 2, "C": 3 ].isEmpty()
+// → false
+
+[:].isEmpty()
+// → true
 ```
