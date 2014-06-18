@@ -1,10 +1,10 @@
 # ExSwift
 A set of Swift extensions for standard types and classes.
 
-# Wiki
+## Wiki
 This wiki contains a description and usage examples for each method implemented by ExSwift.
 
-## Extensions
+## Class extensions
 * [Array](Array)
 * [NSArray](NSArray)
 * [Dictionary](Dictionary)
