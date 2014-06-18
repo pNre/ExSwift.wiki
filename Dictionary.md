@@ -314,3 +314,22 @@ dictionary.shift()
 [:].isEmpty()
 // → true
 ```
+
+#Operators
+##Minus
+
+* `- <K, V: Equatable> (first: Dictionary<K, V>, second: Dictionary<K, V>) -> Dictionary<K, V>`
+
+> Equivalent to [`difference`](#difference). `a - b`.
+
+##And
+
+* `& <K, V: Equatable> (first: Dictionary<K, V>, second: Dictionary<K, V>) -> Dictionary<K, V>`
+
+> Equivalent to [`intersection`](#intersection). `a & b`.
+
+##Or
+
+* <code>&#124; <K, V: Equatable> (first: Dictionary<K, V>, second: Dictionary<K, V>) -> Dictionary<K, V></code>
+
+> Equivalent to [`union`](#union). <code>a &#124; b</code>.
