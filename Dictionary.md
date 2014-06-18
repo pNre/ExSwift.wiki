@@ -170,3 +170,20 @@ let dictionary3 = [ "D": 4 ]
 dictionary1.intersection(dictionary2)
 // → [ A: 1 ]
 ```
+
+##Transformation
+###`filter`
+
+* `filter (testFunction test: (KeyType, ValueType) -> Bool) -> Dictionary<KeyType, ValueType>`
+
+> Constructs a dictionary containing each `key, value` pair from `self` such that `testFunction(key, value)` evaluates to `true`.
+
+#### Example
+```swift
+let dictionary = [ "A": 1, "B": 2, "C": 3 ]
+let filtered = dictionary.filter {
+    key, value in return key != "A"
+}
+println(filtered) 
+// → [B: 2, C: 3]
+```
