@@ -603,6 +603,23 @@ array.flatten() as Int[]
 // → [1, 2, 3, 4, 5, 6]
 ```
 
+***
+
+### `partition`
+
+* `partition (var n: Int, var step: Int? = nil) -> Array<Array<Element>>`
+* `partition (var n: Int, var step: Int? = nil, pad: Element[]?) -> Array<Array<Element>>`
+
+> Produces an array of arrays, each containing `n` elements, each offset by `step`.<br>
+> `pad` is an array of elements to pad the last partition if it is not long enough to contain `n` elements. If `nil` is passed or there are not enough pad elements the last partition may less than `n` elements long.
+
+#### Example
+```
+let array = [1, 2, 3, 4, 5]
+array.partition(2, step: 1)
+// → [[1, 2], [2, 3], [3, 4], [4, 5]]
+```
+
 ## Mutating methods
 
 ### `remove`
