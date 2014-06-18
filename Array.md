@@ -620,6 +620,37 @@ array.partition(2, step: 1)
 // → [[1, 2], [2, 3], [3, 4], [4, 5]]
 ```
 
+***
+
+### `partitionAll`
+
+* `partitionAll (var n: Int, var step: Int? = nil) -> Array<Array<Element>>`
+
+> Produces an array of arrays, each containing `n` elements, each offset by `step`.<br>
+> This method allows the last partition to be less than `n` elements long without using padding elements.
+
+#### Example
+```
+let array = [1, 2, 3, 4, 5]
+array.partitionAll(2, step: 1)
+// → [[1, 2], [2, 3], [3, 4], [4, 5], [5]]
+```
+
+***
+
+### `partitionBy`
+
+* `partitionBy <T: Equatable> (cond: (Element) -> T) -> Array<Array<Element>>`
+
+> Applies `cond` to each element in array, splitting it each time cond returns a new value.
+
+#### Example
+```
+let array = [1, 7, 3, 6, 10, 12]
+array.partitionBy { $0 % 3 }
+// → [[1, 7], [3, 6], [10], [12]]
+```
+
 ## Mutating methods
 
 ### `remove`
