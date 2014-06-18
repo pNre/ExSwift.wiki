@@ -65,3 +65,22 @@ let dictionary = ["A": 1, "B": 2, "C": 3]
 dictionary.has("A")
 // → true
 ```
+
+***
+
+### `pick`, `at`
+
+* `pick (keys: KeyType[]) -> Dictionary`
+* `pick (keys: KeyType...) -> Dictionary`
+* `at (keys: KeyType...) -> Dictionary`
+
+> Return a copy of `self`, containing the couples `(key, value)` for the whitelisted `keys`.
+
+#### Examples
+
+##### Without indexes
+```swift
+let dictionary = ["A": 1, "B": 2, "C": 3, "D": 4]
+dictionary.pick("A", "C")
+// → ["A": 1, "C": 3]
+```
