@@ -32,7 +32,7 @@
 
 #### Example
 
-```
+```swift
 5.times { println("Hi") }
 /* Prints → */
 // → Hi
@@ -52,7 +52,7 @@
 
 #### Example
 
-```
+```swift
 5.upTo(7, { println($0) })
 /* Prints → */
 // → 5
@@ -70,7 +70,7 @@
 
 #### Example
 
-```
+```swift
 7.downTo(5, { println($0) })
 /* Prints → */
 // → 7
@@ -88,7 +88,7 @@
 
 #### Example
 
-```
+```swift
 4.isEven()
 // → true
 ```
@@ -103,7 +103,7 @@
 
 #### Example
 
-```
+```swift
 3.isOdd()
 // → true
 ```
@@ -119,7 +119,7 @@
 
 #### Example
 
-```
+```swift
 5.clamp(0...4)
 // → 4
 
@@ -137,7 +137,7 @@
 
 #### Example
 
-```
+```swift
 (-2).abs()
 // → 2
 
@@ -155,7 +155,7 @@
 
 #### Example
 
-```
+```swift
 6.gcd(3)
 // → 3
 ```
@@ -170,7 +170,7 @@
 
 #### Example
 
-```
+```swift
 3.lcm(4)
 // → 12
 ```
@@ -185,7 +185,7 @@
 
 #### Example
 
-```
+```swift
 5.isIn(4..10)
 // → true
 ```
@@ -200,7 +200,7 @@
 
 #### Example
 
-```
+```swift
 512.digits()
 // → [5, 1, 2]
 ```
@@ -215,7 +215,7 @@
 
 #### Example
 
-```
+```swift
 Int.random(min: 5, max: 10)
 // → 6
 ```
