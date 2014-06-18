@@ -1,5 +1,5 @@
 # ExSwift
-The following methods are defined as `static` on the `class ExSwift` or `class Ex : ExSwift`.
+The following methods are defined as `static` on the `class ExSwift`.
 - Methods
  - [`after`](#after)
  - [`once`](#once)
@@ -17,7 +17,7 @@ The following methods are defined as `static` on the `class ExSwift` or `class E
 
 #### Example
 ```swift
-let f = Ex.after(2, { println("Ciao") })
+let f = ExSwift.after(2, { println("Ciao") })
 f()
 // → 
 f()
@@ -39,7 +39,7 @@ f()
 
 #### Example
 ```swift
-let greet = Ex.once { (names: String...) -> () in println("Hello " + names[0]) }
+let greet = ExSwift.once { (names: String...) -> () in println("Hello " + names[0]) }
 
 greet("World")
 // → Hello World
@@ -63,7 +63,7 @@ let add = {
     return params.reduce(0, { return $0 + $1 })
 }
 
-let add5 = Ex.partial(add, 5)
+let add5 = ExSwift.partial(add, 5)
 
 add5(10)
 // → 15
@@ -87,7 +87,7 @@ let concat = {
     return params.implode(" ")!
 }
 
-let helloWorld = Ex.bind(concat, "Hello", "World")
+let helloWorld = ExSwift.bind(concat, "Hello", "World")
 
 helloWorld()
 // → Hello World
