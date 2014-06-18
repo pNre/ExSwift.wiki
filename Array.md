@@ -70,7 +70,7 @@
 #### Examples
 
 ##### Without indexes
-```
+```swift
 let array = [5, 1, 0, 10]
 array.each { item in println(item) }
 /* Prints → */
@@ -92,7 +92,7 @@ array.each { item in println(item) }
 #### Examples
 
 ##### Without indexes
-```
+```swift
 let array = [5, 1, 0, 10]
 array.each { item in println(item) }
 /* Prints → */
@@ -103,7 +103,7 @@ array.each { item in println(item) }
 ```
 
 ##### With indexes
-```
+```swift
 let array = [5, 1, 0, 10]
 array.each { item, index in println(index, item) }
 /* Prints → */
@@ -122,14 +122,14 @@ array.each { item, index in println(index, item) }
 
 #### Example
 ##### Non empty array
-```
+```swift
 let array = [1, 2, 3, 4, 5]
 array.first()!
 // → 1
 ```
 
 ##### Empty array
-```
+```swift
 let array: Int[] = []
 array.first()
 // → nil
@@ -147,14 +147,14 @@ array.first()
 
 #### Examples
 ##### Non empty array
-```
+```swift
 let array = [1, 2, 3, 4, 5]
 array.last()!
 // → 5
 ```
 
 ##### Empty array
-```
+```swift
 let array: Int[] = []
 array.last()
 // → nil
@@ -181,25 +181,25 @@ array.last()
 Considering `let array = [1, 2, 3, 4]`
 
 ##### `n: Int`, `n > 0`
-```
+```swift
 array.get(2)!
 // → 3
 ```
 
 ##### `n: Int`, `n > count > 0`
-```
+```swift
 array.get(4)!
 // → 1
 ```
 
 ##### `n: Int`, `n < 0`
-```
+```swift
 array.get(-1)!
 // → 4
 ```
 
 ##### `r: Range<Int>`
-```
+```swift
 array.get(0..2)!
 // → [1, 2]
 ```
@@ -213,7 +213,7 @@ array.get(0..2)!
 > Maps each index in `indexes` to its value in `self`.
 
 #### Example
-```
+```swift
 let array = ["A", "B", "C", "D"]
 array.at(0, 2)
 // → ["A", "C"]
@@ -228,7 +228,7 @@ array.at(0, 2)
 > Returns the first `n` elements of `self`.
 
 #### Example
-```
+```swift
 let array = ["A", "B", "C", "D"]
 array.take(2)
 // → ["A", "B"]
@@ -243,7 +243,7 @@ array.take(2)
 > Returns the elements of the array up until an element does not meet the condition.
 
 #### Example
-```
+```swift
 let array = [1, 2, 3, 4, 5]
 array.takeWhile { $0 < 3 }
 // → [1 , 2]
@@ -257,7 +257,7 @@ array.takeWhile { $0 < 3 }
 > Returns the last `n` elements of `self`.
 
 #### Example
-```
+```swift
 let array = ["A", "B", "C", "D"]
 array.tail(2)
 // → ["C", "D"]
@@ -271,7 +271,7 @@ array.tail(2)
 > Returns the subsequence `n..(count - n)` of `self`.
 
 #### Example
-```
+```swift
 let array = ["A", "B", "C", "D"]
 array.skip(1)
 // → ["B", "C", "D"]
@@ -285,7 +285,7 @@ array.skip(1)
 > Skips the elements of the array up until the condition returns false.
 
 #### Example
-```
+```swift
 let array = [1, 2, 3, 4, 5]
 array.skipWhile { $0 < 3 }
 // → [3, 4, 5]
@@ -300,7 +300,7 @@ array.skipWhile { $0 < 3 }
 > Returns an array of `n` random `self` elements. 
 
 #### Example
-```
+```swift
 let array = ["A", "B", "C", "D"]
 array.sample(2)
 // → ["D", "A"]
@@ -314,7 +314,7 @@ array.sample(2)
 > Returns `true` if `self` contains `items`, `false` otherwise.
 
 #### Example
-```
+```swift
 let array = ["A", "B", "C", "D"]
 array.contains("A", "C")
 // → true
@@ -333,7 +333,7 @@ array.contains("Z")
 
 #### Example
 
-```
+```swift
 let array = [5, 6, 7]
 
 /* array contains 7 */
@@ -355,7 +355,7 @@ array.indexOf(10)
 
 #### Example
 
-```
+```swift
 let array = [5, 6, 7, 2, 7]
 
 /* array contains 7 */
@@ -376,7 +376,7 @@ array.lastIndexOf(10)
 > If `self`'s elements implement `Comparable`, returns the biggest one. 
 
 #### Example
-```
+```swift
 let array = [5, 1, 0, 10, 3]
 array.max() as Int
 // → 10
@@ -390,7 +390,7 @@ array.max() as Int
 > If `self`'s elements implement `Comparable`, returns the smallest one. 
 
 #### Example
-```
+```swift
 let array = [5, 1, 0, 10, 3]
 array.min() as Int
 // → 0
@@ -405,7 +405,7 @@ array.min() as Int
 > Executes `call` on each element in `self` and returns `true` if `call` returns `true` for anyone of them.
 
 #### Example
-```
+```swift
 let array = ["A", "B", "C", "D"]
 
 /* Positive */
@@ -426,7 +426,7 @@ array.any { $0 == "Z" }
 > Executes `call` on each element in `self` and returns `true` if `call` returns `true` for each one of them.
 
 #### Example
-```
+```swift
 let array = [4, 6, 8, 10]
 
 /* Positive */
@@ -447,7 +447,7 @@ array.all { $0 < 8 }
 > Returns a copy of `self` without any duplicate element.
 
 #### Example
-```
+```swift
 let array = ["A", "B", "A", "B"]
 array.unique() as String[]
 // → ["A", "B"]
@@ -464,7 +464,7 @@ array.unique() as String[]
 
 #### Example
 
-```
+```swift
 [1, 2].zip(["A", "B"])
 // → [[1, "A"], [2, "B"]]
 ```
@@ -478,7 +478,7 @@ array.unique() as String[]
 > Returns a shuffled copy of `self` using the Fisher-Yates shuffle. 
 
 #### Example
-```
+```swift
 let array = ["A", "B", "C", "D"]
 array.shuffled()
 // → ["D", "A", "B", "C"]
@@ -493,7 +493,7 @@ array.shuffled()
 > Opposite of `filter`. Returns a copy of `self` containing `self`'s items for which `exclude` returns `true`. 
 
 #### Example
-```
+```swift
 let array = [5, 6, 7, 8]
 array.reject{ $0.isEven() }
 // → [5, 7]
@@ -508,7 +508,7 @@ array.reject{ $0.isEven() }
 > Collect `self` into arrays, grouped by the result of `groupingFunction`. 
 
 #### Example
-```
+```swift
 let array = [5, 6, 7, 8]
 array.groupBy{ value in 
     return value.isEven() ? "even" : "odd"
@@ -524,7 +524,7 @@ array.groupBy{ value in
 > Similar to [`groupBy`](#groupby), instead of returning a list of values, returns the number of values for each group.
 
 #### Example
-```
+```swift
 let array = [5, 6, 7, 8]
 let result = array.countBy{ value -> String in
     return value.isEven() ? "even" : "odd"
@@ -541,7 +541,7 @@ let result = array.countBy{ value -> String in
 > `Swift.reduce` with initial argument `self[0]`.
 
 #### Example
-```
+```swift
 let list = [[0, 1], [2, 3], [4, 5]]
 list.reduce { return $0 + $1 }
 // → [0, 1, 2, 3, 4, 5]
@@ -559,7 +559,7 @@ list.reduce { return $0 + $1 }
 #### Examples
 ##### With initial argument
 
-```
+```swift
 let list = [[0, 1], [2, 3], [4, 5]]
 list.reduceRight(Array<Int>(), { return $0 + $1 })
 // → [4, 5, 2, 3, 0, 1]
@@ -567,7 +567,7 @@ list.reduceRight(Array<Int>(), { return $0 + $1 })
 
 ##### Without initial argument
 
-```
+```swift
 let list = ["A", "B", "C"]
 list.reduceRight(+)
 // → "CAB"
@@ -582,7 +582,7 @@ list.reduceRight(+)
 > Joins the elements in `self` using `separator`.
 
 #### Example
-```
+```swift
 let array = ["Hello", "World"]
 array.implode(", ")
 // → "Hello, World"
@@ -597,7 +597,7 @@ array.implode(", ")
 > Flattens a nested array.
 
 #### Example
-```
+```swift
 let array = [1, 2, [3, 4, [5]], 6]
 array.flatten() as Int[]
 // → [1, 2, 3, 4, 5, 6]
@@ -614,7 +614,7 @@ array.flatten() as Int[]
 > `pad` is an array of elements to pad the last partition if it is not long enough to contain `n` elements. If `nil` is passed or there are not enough pad elements the last partition may less than `n` elements long.
 
 #### Example
-```
+```swift
 let array = [1, 2, 3, 4, 5]
 array.partition(2, step: 1)
 // → [[1, 2], [2, 3], [3, 4], [4, 5]]
@@ -630,7 +630,7 @@ array.partition(2, step: 1)
 > This method allows the last partition to be less than `n` elements long without using padding elements.
 
 #### Example
-```
+```swift
 let array = [1, 2, 3, 4, 5]
 array.partitionAll(2, step: 1)
 // → [[1, 2], [2, 3], [3, 4], [4, 5], [5]]
@@ -645,7 +645,7 @@ array.partitionAll(2, step: 1)
 > Applies `cond` to each element in array, splitting it each time cond returns a new value.
 
 #### Example
-```
+```swift
 let array = [1, 7, 3, 6, 10, 12]
 array.partitionBy { $0 % 3 }
 // → [[1, 7], [3, 6], [10], [12]]
@@ -660,7 +660,7 @@ array.partitionBy { $0 % 3 }
 > If `self` contains `item`, removes it.
 
 #### Example
-```
+```swift
 let array = ["A", "B", "C", "D"]
 array.remove("B")
 array
@@ -676,7 +676,7 @@ array
 > Shuffles the items in `self` using the Fisher-Yates shuffle. 
 
 #### Example
-```
+```swift
 let array = ["A", "B", "C", "D"]
 array.shuffle()
 array
@@ -691,7 +691,7 @@ array
 > Removes `self`'s last element and returns it.
 
 #### Example
-```
+```swift
 let array = ["A", "B", "C", "D"]
 array.pop()
 // → "D"
@@ -708,7 +708,7 @@ array
 > Appends `newElement` to `self`. Equivalent to `append(element)`.
 
 #### Example
-```
+```swift
 let array = ["A", "B", "C", "D"]
 array.push("E")
 array
@@ -724,7 +724,7 @@ array
 > Removes `self`'s first element and returns it.
 
 #### Example
-```
+```swift
 let array = ["A", "B", "C", "D"]
 array.shift()
 // → "A"
@@ -740,7 +740,7 @@ array
 > Prepends `newElement` to `self`.
 
 #### Example
-```
+```swift
 let array = ["A", "B", "C", "D"]
 array.unshift("0")
 array
@@ -757,7 +757,7 @@ array
 > Constructs an array containing all the common elements between `self` and each array in `values`.
 
 #### Example
-```
+```swift
 let array_1 = [1, 2, 3, 4, 5]
 let array_2 = [4, 5]
 let array_3 = [3, 5, 4]
@@ -779,7 +779,7 @@ array_1 & array_2 & array_3
 > Joins `self` and each array in `values`.
 
 #### Example
-```
+```swift
 let array_1 = [1, 2, 3, 4]
 let array_2 = [4, 5]
 let array_3 = [3, 5, 4]
@@ -802,7 +802,7 @@ array_1 | array_2 | array_3
 > Constructs an array containing all the elements that are in `self` and not in each array in `values`.
 
 #### Example
-```
+```swift
 let array_1 = [1, 2, 3, 4]
 let array_2 = [4, 5]
 let array_3 = [3, 6, 8]
@@ -823,7 +823,7 @@ array_1 - array_2 - array_3
 > Given a range (`range`), returns an array containing the elements of that range. 
 
 #### Example
-```
+```swift
 Array<Int>.range(0...2)
 // → [0, 1, 2]
 ```
