@@ -5,6 +5,7 @@ The following methods are defined as `static` on the `class ExSwift`.
  - [`once`](#once)
  - [`partial`](#partial)
  - [`bind`](#bind)
+ - [`cached`](#cached)
 
 #Methods
 
@@ -13,7 +14,7 @@ The following methods are defined as `static` on the `class ExSwift`.
 * `after <P, T> (n: Int, call: (P...) -> T) -> ((P...) -> T?)`
 * `after <T> (n: Int, call: Void -> T) -> (Void -> T?)`
 
-> Returns a function `f: (P...) -> T?` that executes `call` only after being called `n` times.
+> Creates a wrapper that, executes `function` only after being called `n` times.
 
 #### Example
 ```swift
@@ -35,7 +36,7 @@ f()
 * `once <P, T> (call: (P...) -> T) -> ((P...) -> T?)`
 * `once <T> (call: Void -> T) -> (Void -> T?)`
 
-> Returns a function `f: (P...) -> T?` that executes `call` once.
+> Creates a wrapper that, when called for the first time (only) invokes `function`.
 
 #### Example
 ```swift
@@ -54,7 +55,7 @@ greet("People")
 
 * `partial <P, T> (function: (P...) -> T, _ parameters: P...) -> ((P...) -> T)`
 
-> Creates a function that, when called, invokes `function` with any additional partial arguments prepended to those provided to the new function.
+> Creates a wrapper that, when called, invokes `function` with any additional partial arguments prepended to those provided to the new function.
 
 #### Example
 ```swift
@@ -78,7 +79,7 @@ add5(1, 2)
 
 * `bind <P, T> (function: (P...) -> T, _ parameters: P...) -> (Void -> T)`
 
-> Creates a function that, when called, invokes `function` with `parameters`.
+> Creates a wrapper (without any parameter) that, when called, invokes `function` automatically passing `parameters` as arguments.
 
 #### Example
 ```swift
@@ -91,4 +92,34 @@ let helloWorld = ExSwift.bind(concat, "Hello", "World")
 
 helloWorld()
 // → Hello World
+```
+
+***
+
+###`cached`
+
+* `cached <P, R> (function: (P...) -> R, hash: ((P...) -> P)) -> ((P...) -> R)`
+* `cached <P, R> (function: (P...) -> R) -> ((P...) -> R)`
+
+> Creates a wrapper for `function` that caches the result of `function`'s invocations. `hash`, if specified, is the parameters based hashing function that computes the key used to store each result in the cache.
+
+#### Example
+```swift
+// Slow Fibonacci
+func fib(params: Int...) -> Int {
+    let n = params[0]
+    
+    if n <= 1 {
+        return n
+    }
+    return fib(n - 1) + fib(n - 2)
+}
+
+let fibonacci = Ex.cached(fib)
+
+// This one is computed (fib is called 465 times)
+fibonacci(12)
+
+// The results is taken from the cache (fib is not called)
+fibonacci(12)
 ```
