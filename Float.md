@@ -2,6 +2,9 @@
 * Instance methods
   - [`abs`](#abs)
   - [`sqrt`](#sqrt)
+  - [`floor`](#floor)
+  - [`ceil`](#ceil)
+  - [`round`](#round)
   - [`digits`](#digits)
 * Class methods
   - [`random`](#random)
@@ -11,15 +14,7 @@
 
 * `abs () -> Float`
 
-> Absolute value of `self`.
-
-#### Example
-
-```swift
-let f = -10.0
-f.abs()
-// → 10.0
-```
+> Equivalent to `fabsf(self)`.
 
 ***
 
@@ -27,15 +22,31 @@ f.abs()
 
 * `sqrt () -> Float`
 
-> Squared root of `self`.
+> Equivalent to `sqrtf(self)`.
 
-#### Example
+***
 
-```swift
-let f = 9.0
-f.sqrt()
-// → 3
-```
+### `floor`
+
+* `floor () -> Float`
+
+> Equivalent to `floorf(self)`.
+
+***
+
+### `ceil`
+
+* `ceil () -> Float`
+
+> Equivalent to `ceilf(self)`.
+
+***
+
+### `round`
+
+* `round () -> Float`
+
+> Equivalent to `roundf(self)`.
 
 ***
 
