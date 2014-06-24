@@ -21,14 +21,14 @@
 ##Iteration
 ### `times`
 
-* `times <T> (call: () -> T)`
-* `times (call: () -> ())`
+* `times <T> (function: () -> T)`
+* `times (function: () -> ())`
 
-> Iterates `call`, `self` times.
+> Iterates `function `, `self` times.
 
-* `times <T> (call: (Int) -> T)`
+* `times <T> (function: (Int) -> T)`
 
-> Iterates `call`, with an `Int` index argument, `self` times.
+> Iterates `function `, with an `Int` index argument, `self` times.
 
 #### Example
 
@@ -46,9 +46,9 @@
 
 ### `upTo`
 
-* `upTo (limit: Int, call: (Int) -> ())`
+* `upTo (limit: Int, function: (Int) -> ())`
 
-> Iterates `call`, passing in integer values from `self` up to and including `limit`.
+> Iterates `function`, passing in integer values from `self` up to and including `limit`.
 
 #### Example
 
@@ -64,9 +64,9 @@
 
 ### `downTo`
 
-* `downTo (limit: Int, call: (Int) -> ())`
+* `downTo (limit: Int, function: (Int) -> ())`
 
-> Iterates `call`, passing in integer values from `self` down to and including `limit`.
+> Iterates `function`, passing in integer values from `self` down to and including `limit`.
 
 #### Example
 
