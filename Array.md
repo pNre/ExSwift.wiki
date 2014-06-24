@@ -37,6 +37,7 @@
     - [`partition`](#partition)
     - [`partitionAll`](#partitionall)
     - [`partitionBy`](#partitionby)
+    - [`toDictionary`](#todictionary)
   - [Mutating methods](#mutating-methods)
     - [`remove`](#remove)
     - [`shuffle`](#shuffle)
@@ -651,6 +652,35 @@ array.partitionAll(2, step: 1)
 let array = [1, 7, 3, 6, 10, 12]
 array.partitionBy { $0 % 3 }
 // → [[1, 7], [3, 6], [10], [12]]
+```
+
+***
+
+### `toDictionary`
+
+* `toDictionary <U> (keySelector:(Element) -> U) -> Dictionary<U, Element>`
+
+> Converts the array to a dictionary with the keys supplied via the `keySelector`.
+
+#### Example
+```swift
+class Person {
+    let name: String, age: Int, id: String
+    init(_ name: String, _ age: Int, _ id: String){
+        self.name = name
+        self.age = age
+        self.id = id
+    }
+}
+
+let people = [
+    Person("bob", 25, "P1"),
+    Person("frank", 45, "P2"),
+    Person("ian", 35, "P3")
+]
+
+let dictionary = people.toDictionary { $0.id }
+// → [P3: Person (has 3 children), P1: Person (has 3 children), P2: Person (has 3 children)]
 ```
 
 ## Mutating methods
