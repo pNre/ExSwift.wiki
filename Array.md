@@ -44,6 +44,8 @@
     - [`push`](#push)
     - [`shift`](#shift)
     - [`unshift`](#unshift)
+  - [Sorting](#sorting)
+    - [`sortBy`](#sortby)
   - [Sets](#sets)
     - [`intersection`](#intersection)
     - [`union`](#union)
@@ -745,6 +747,22 @@ let array = ["A", "B", "C", "D"]
 array.unshift("0")
 array
 // → ["0", "A", "B", "C", "D"]
+```
+
+## Sorting
+
+### `sortBy`
+
+* `sortBy (isOrderedBefore: (T, T) -> Bool) -> Array<T>`
+
+> Sorts the array by the given comparison function.
+
+#### Example
+
+```swift
+let sourceArray = [2, 3, 6, 5]
+let sortedArray = sourceArray.sortBy {$0 < $1}
+// → [2, 3, 5, 6]
 ```
 
 ## Sets
