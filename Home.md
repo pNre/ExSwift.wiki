@@ -8,6 +8,7 @@ This wiki contains a description and usage examples for each method implemented 
 * [Array](Array)
 * [NSArray](NSArray)
 * [Dictionary](Dictionary)
+* [SequenceOf](SequenceOf)
 * [String](String)
 * [Int](Int)
 * [Float](Float)
