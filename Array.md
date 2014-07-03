@@ -45,6 +45,7 @@
     - [`push`](#push)
     - [`shift`](#shift)
     - [`unshift`](#unshift)
+    - [`insert`](#insert)
   - [Sorting](#sorting)
     - [`sortBy`](#sortby)
   - [Sets](#sets)
@@ -777,6 +778,22 @@ let array = ["A", "B", "C", "D"]
 array.unshift("0")
 array
 // → ["0", "A", "B", "C", "D"]
+```
+
+***
+
+### `insert`
+
+* `insert (newArray: Array, atIndex: Int)`
+
+> Like the default `insert` function with an array as first parameter. Inserts `newArray` at `atIndex` in `self`.
+
+#### Example
+```swift
+var array = ["A", "B", "C", "D"]
+array.insert(["F", "G"], 3)
+println(array)
+// → ["A", "B", "C", "F", "G", "D"]
 ```
 
 ## Sorting
