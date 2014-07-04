@@ -272,7 +272,7 @@ array.tail(2)
 ### `skip`
 * `skip (n: Int) -> Array`
 
-> Returns the subsequence `n..(count - n)` of `self`.
+> Returns the subsequence `n..count` of `self`.
 
 #### Example
 ```swift
