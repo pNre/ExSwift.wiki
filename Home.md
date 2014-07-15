@@ -12,6 +12,7 @@ This wiki contains a description and usage examples for each method implemented 
 * [String](String)
 * [Int](Int)
 * [Float](Float)
+* [Double](Double)
 * [Range](Range)
 
 ## Utilities
