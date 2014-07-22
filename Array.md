@@ -540,9 +540,9 @@ let result = array.countBy{ value -> String in
 
 ### `reduce`
 
-* `reduce (combine: (Element, Element) -> Element) -> Element`
+* `reduce (combine: (Element, Element) -> Element) -> Element?`
 
-> `Swift.reduce` with initial argument `self[0]`.
+> `Swift.reduce` with initial argument `self[0]` (if `self` is not empty)
 
 #### Example
 ```swift
@@ -556,7 +556,7 @@ list.reduce { return $0 + $1 }
 ### `reduceRight`
 
 * `reduceRight <U>(initial: U, combine: (U, Element) -> U) -> U`
-* `reduceRight (combine: (Element, Element) -> Element) -> Element`
+* `reduceRight (combine: (Element, Element) -> Element) -> Element?`
 
 > Similar to `reduce`, but the elements are enumerated from right to left.
 
@@ -603,7 +603,7 @@ array.implode(", ")
 #### Example
 ```swift
 let array = [1, 2, [3, 4, [5]], 6]
-array.flatten() as Int[]
+array.flatten() as NSNumber[]
 // → [1, 2, 3, 4, 5, 6]
 ```
 
