@@ -10,6 +10,7 @@
     - [`at`](#at)
     - [`take`](#take)
     - [`takeWhile`](#takewhile)
+    - [`takeFirst`](#takefirst)
     - [`tail`](#tail)
     - [`skip`](#skip)
     - [`skipWhile`](#skipwhile)
@@ -251,6 +252,21 @@ array.take(2)
 let array = [1, 2, 3, 4, 5]
 array.takeWhile { $0 < 3 }
 // → [1 , 2]
+```
+
+***
+
+### `takeFirst`
+
+* `takeFirst (condition: (Element) -> Bool) -> Element`
+
+> Returns the first element in the array to meet the condition.
+
+#### Example
+```swift
+let array = [1, 2, 3, 4, 5]
+array.takeFirst { $0 % 2 == 0 }
+// → 2
 ```
 
 ***
