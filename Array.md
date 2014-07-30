@@ -346,8 +346,10 @@ array.contains("Z")
 ***
 
 ### `indexOf`
-
+##### With an `Equatable` element
 * `indexOf <T: Equatable> (item: T) -> Int?`
+##### With a block
+* `indexOf (condition: Element -> Bool) -> Int?`
 
 > If `self` contains any `item`, returns the index of the first one, `nil` if `item` is not in `self`.
 
@@ -363,6 +365,10 @@ array.indexOf(7)!
 /* array does not contain 10 */
 array.indexOf(10)
 // → nil
+
+/* index of the first element > 5 */
+array.indexOf { $0 > 5 }!
+// → 1
 ```
 
 ***
