@@ -19,6 +19,8 @@
     - [`reduce`](#reduce) 
     - [`groupBy`](#groupby) 
     - [`countBy`](#countby)
+    - [`mapFilter`](#mapfilter)
+    - [`mapFilterValues`](#mapfiltervalues)
   - [Mutating methods](#mutating-methods)
     - [`shift`](#shift) 
   - [More](#more)
@@ -283,6 +285,15 @@ let g = group.countBy(groupingFunction: {
 
 // → [false: 1, true: 2]
 ```
+
+***
+
+###`mapFilter`
+
+***
+
+###`mapFilterValues`
+
 
 ##Mutating methods
 ###`shift`
