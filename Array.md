@@ -34,7 +34,7 @@
     - [`reduce`](#reduce)
     - [`reduceRight`](#reduceright)
     - [`implode`](#implode)
-    - [`flatten`](#flatten)
+    - [`flatten`, `flattenAny`](#flatten)
     - [`partition`](#partition)
     - [`partitionAll`](#partitionall)
     - [`partitionBy`](#partitionby)
@@ -619,7 +619,8 @@ array.implode(", ")
 
 ### `flatten`
 
-* `flatten <OutType> () -> OutType[]`
+* `flatten <OutType> () -> [OutType]`
+* `flattenAny () -> [AnyObject]`
 
 > Flattens a nested array.
 
