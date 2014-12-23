@@ -259,7 +259,7 @@ array.takeWhile { $0 < 3 }
 
 ### `takeFirst`
 
-* `takeFirst (condition: (Element) -> Bool) -> Element`
+* `takeFirst (condition: (Element) -> Bool) -> Element?`
 
 > Returns the first element in the array to meet the condition.
 
