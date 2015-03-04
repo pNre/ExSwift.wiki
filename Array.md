@@ -17,6 +17,7 @@
     - [`sample`](#sample)
   - [Searching](#searching)
     - [`contains`](#contains)
+    - [`find`](#find)
     - [`indexOf`](#indexof)
     - [`lastIndexOf`](#lastindexof)
     - [`max`](#max)
@@ -346,13 +347,43 @@ array.contains("Z")
 
 ***
 
+### `find`
+
+##### With an `Equatable` element
+* `find <T: Equatable> (item: T) -> T?`
+
+> Returns the first element in the array equal to `item`.
+
+##### With a closure
+* `find (condition: Element -> Bool) -> Element?`
+
+> Returns the first element in the array to meet the condition.
+
+#### Example
+```swift
+let array = [1, 2, 3, 4, 5]
+array.find(3)
+// → 3
+
+array.find { $0 % 2 == 0 }
+// → 2
+
+array.find(6)
+// → nil
+```
+
+***
+
 ### `indexOf`
 ##### With an `Equatable` element
 * `indexOf <T: Equatable> (item: T) -> Int?`
-##### With a block
+
+> Returns the index of the first element in the array equal to `item`.
+
+##### With a closure
 * `indexOf (condition: Element -> Bool) -> Int?`
 
-> If `self` contains any `item`, returns the index of the first one, `nil` if `item` is not in `self`.
+> Returns the first index of the element in the array to meet the condition.
 
 #### Example
 
