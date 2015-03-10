@@ -628,7 +628,7 @@ list.reduceRight(Array<Int>(), { return $0 + $1 })
 ```swift
 let list = ["A", "B", "C"]
 list.reduceRight(+)
-// → "CAB"
+// → "CBA"
 ```
 
 ***
