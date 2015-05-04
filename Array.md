@@ -101,7 +101,7 @@ array.each { item in println(item) }
 ##### Without indexes
 ```swift
 let array = [5, 1, 0, 10]
-array.each { item in println(item) }
+array.eachRight { item in println(item) }
 /* Prints → */
 // 10
 // 0
@@ -112,7 +112,7 @@ array.each { item in println(item) }
 ##### With indexes
 ```swift
 let array = [5, 1, 0, 10]
-array.each { item, index in println(index, item) }
+array.eachRight { item, index in println(index, item) }
 /* Prints → */
 // (3, 10)
 // (2, 0)
