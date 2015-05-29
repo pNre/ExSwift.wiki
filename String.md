@@ -63,7 +63,7 @@ let string = "AB[31]"
 let matches = string.matches("\\d+")!
 let range = matches[0].rangeAtIndex(0)
 
-string[range.location..(range.location + range.length)]
+string[range.location...(range.location + range.length)]
 // → 31
 ```
 
