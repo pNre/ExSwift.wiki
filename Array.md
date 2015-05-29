@@ -755,7 +755,7 @@ array.mapFilter { value -> Int? in
     if value > 7 { return nil }
     return value + 1
 }
-// → [2, 8]
+// → [2, 8, 4, 7]
 ```
 
 ## Mutating methods
