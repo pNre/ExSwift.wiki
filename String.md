@@ -21,7 +21,7 @@
   - [*Star*](#star)
   - [*Matching*](#matching)
 
-#Properties
+# Properties
 ### `length`
 
 > Length of `self`.
@@ -33,8 +33,8 @@
 // → 5
 ```
 
-#Instance methods
-##Sub-strings
+# Instance methods
+## Sub-strings
 ### `at`
 
 * `at (indexes: Int...) -> String[]`
@@ -49,7 +49,7 @@ str.at(2, 3, 5)
 // → ["i", "s", "i"]
 ```
 
-##Pattern matching
+## Pattern matching
 ### `matches`
 
 * `matches (pattern: String, ignoreCase: Bool = false) -> NSTextCheckingResult[]?`
@@ -67,7 +67,7 @@ string[range.location...(range.location + range.length)]
 // → 31
 ```
 
-##Editing
+## Editing
 
 ### `capitalized`
 * `capitalized () -> String`
@@ -137,7 +137,7 @@ string[range.location...(range.location + range.length)]
 // → Hello
 ```
 
-##Misc
+## Misc
 
 ### `explode`
 * `explode (separator: Character) -> String[]`
@@ -151,7 +151,7 @@ string[range.location...(range.location + range.length)]
 // → ["Hello", "World"]
 ```
 
-#Class methods
+# Class methods
 ### `random`
 * `random (var length len: Int = 0, charset: String = "abcdefghijklmnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ0123456789") -> String`
 
@@ -164,8 +164,8 @@ String.random(6)
 // → fi30Xw
 ```
 
-#Operators
-##Subscript
+# Operators
+## Subscript
 
 * `subscript (range: Range<Int>) -> String?`
 
@@ -179,19 +179,19 @@ String.random(6)
 
 > Returns the char at position `index` in `self`.
 
-##Star
+## Star
 
 * `* (first: String, n: Int) -> String`
 
 > Returns a new string by repeating `first`, `n` times.
 
-####Example
+#### Example
 ```swift
 "Ab" * 3
 // → AbAbAb
 ```
 
-##Matching
+## Matching
 
 * `=~ (string: String, pattern: String) -> Bool`
 * `=~ (string: String, options: (pattern: String, ignoreCase: Bool)) -> Bool`
